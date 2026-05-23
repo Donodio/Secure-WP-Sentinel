@@ -1,0 +1,121 @@
+/**
+ * SecureWP Sentinel Admin Styles
+ * Clean, stable baseline
+ */
+
+.securewp-admin-wrap {
+    margin-top: 20px;
+}
+
+.securewp-container {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.securewp-nav {
+    width: 200px;
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.securewp-nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.securewp-nav li {
+    margin: 0;
+}
+
+.securewp-nav a {
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: #23282d;
+    border-bottom: 1px solid #eee;
+}
+
+.securewp-nav a:hover {
+    background: #f1f1f1;
+}
+
+.securewp-nav a.active {
+    background: #0073aa;
+    color: #fff;
+    font-weight: 600;
+}
+
+.securewp-content {
+    flex: 1;
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.securewp-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.stat-card {
+    background: #f9f9f9;
+    padding: 15px;
+    border: 1px solid #e5e5e5;
+    text-align: center;
+}
+
+.stat-card h3 {
+    margin: 0 0 10px;
+    font-size: 14px;
+    color: #666;
+}
+
+.stat-card p {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    color: #23282d;
+}
+
+/* Status Badges */
+.status-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.status-active { background: #e7f6ed; color: #2e7d32; }
+.status-inactive { background: #f1f1f1; color: #666; }
+
+/* Risk Badges */
+.risk-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.risk-none { background: #e7f6ed; color: #2e7d32; }
+.risk-low { background: #fff8e1; color: #f57f17; }
+.risk-medium { background: #fff3e0; color: #e65100; }
+.risk-high { background: #ffebee; color: #c62828; }
+.risk-critical { background: #b71c1c; color: #fff; }
+
+/* Loading Animation */
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.animate-spin {
+    display: inline-block;
+    animation: spin 1s linear infinite;
+}

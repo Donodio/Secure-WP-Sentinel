@@ -1,0 +1,3817 @@
+# Copyright (C) 2026 SecureWP
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SecureWP Sentinel 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/securewp-sentinel\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-04-05T20:54:19+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: securewp-sentinel\n"
+
+#. Plugin Name of the plugin
+#: securewp-sentinel.php
+#: templates/partials/header.php:19
+msgid "SecureWP Sentinel"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: securewp-sentinel.php
+msgid "https://securewp.io/sentinel"
+msgstr ""
+
+#. Description of the plugin
+#: securewp-sentinel.php
+msgid "Enterprise-grade plugin security scanner, vulnerability monitor, and auto-patcher for WordPress."
+msgstr ""
+
+#. Author of the plugin
+#: securewp-sentinel.php
+msgid "SecureWP"
+msgstr ""
+
+#. Author URI of the plugin
+#: securewp-sentinel.php
+msgid "https://securewp.io"
+msgstr ""
+
+#: src/Admin/AdminPage.php:72
+msgid "WP Sentinel"
+msgstr ""
+
+#: src/Admin/AdminPage.php:73
+msgid "Sentinel"
+msgstr ""
+
+#: src/Admin/AdminPage.php:286
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: src/API/RestAPI.php:217
+msgid "You do not have permission to access this resource."
+msgstr ""
+
+#: src/API/RestAPI.php:300
+#: templates/screens/dashboard.php:30
+#: templates/screens/team-management.php:78
+#: templates/screens/vulnerabilities.php:38
+msgid "Never"
+msgstr ""
+
+#: src/API/RestAPI.php:303
+#: templates/screens/dashboard.php:33
+#: templates/screens/vulnerabilities.php:38
+msgid "ago"
+msgstr ""
+
+#: src/API/RestAPI.php:391
+msgid "Settings saved."
+msgstr ""
+
+#: src/API/RestAPI.php:407
+msgid "Plugin file parameter is required."
+msgstr ""
+
+#. translators: %s: plugin file
+#: src/API/RestAPI.php:436
+#, php-format
+msgid "Plugin %s has been updated."
+msgstr ""
+
+#: src/API/RestAPI.php:499
+#, php-format
+msgid "%d plugins patched successfully, %d failed."
+msgstr ""
+
+#: src/API/RestAPI.php:527
+msgid "All events cleared."
+msgstr ""
+
+#: src/API/RestAPI.php:582
+msgid "Plugin is already inactive."
+msgstr ""
+
+#: src/API/RestAPI.php:598
+#, php-format
+msgid "Plugin %s has been deactivated."
+msgstr ""
+
+#: src/API/RestAPI.php:630
+msgid "Plugin file and version are required."
+msgstr ""
+
+#: src/API/RestAPI.php:643
+msgid "Plugin not found."
+msgstr ""
+
+#: src/API/RestAPI.php:659
+msgid "Could not reach WordPress.org API."
+msgstr ""
+
+#: src/API/RestAPI.php:665
+#, php-format
+msgid "Version %s not available on WordPress.org."
+msgstr ""
+
+#: src/API/RestAPI.php:689
+msgid "Rollback failed."
+msgstr ""
+
+#: src/API/RestAPI.php:697
+#, php-format
+msgid "%s rolled back to version %s."
+msgstr ""
+
+#: src/Modules/Patching/Patcher.php:31
+msgid "You do not have permission to update plugins."
+msgstr ""
+
+#. translators: %s: plugin file
+#: src/Modules/Patching/Patcher.php:46
+#, php-format
+msgid "Plugin \"%s\" not found."
+msgstr ""
+
+#: src/Modules/Patching/Patcher.php:57
+msgid "No update available for this plugin."
+msgstr ""
+
+#: src/Modules/Patching/Patcher.php:79
+msgid "Plugin update failed."
+msgstr ""
+
+#: templates/partials/footer.php:16
+msgid "Firewall Active"
+msgstr ""
+
+#: templates/partials/footer.php:20
+msgid "Nodes: 24/24 Online"
+msgstr ""
+
+#. translators: %s: API version string
+#: templates/partials/footer.php:26
+#, php-format
+msgid "API: %s"
+msgstr ""
+
+#: templates/partials/footer.php:30
+msgid "SECUREWP SENTINEL. ENTERPRISE SECURITY INTELLIGENCE."
+msgstr ""
+
+#: templates/partials/header.php:21
+#: templates/partials/sidebar.php:17
+#: templates/screens/settings.php:150
+msgid "Dashboard"
+msgstr ""
+
+#: templates/partials/header.php:22
+#: templates/partials/sidebar.php:67
+msgid "Sites"
+msgstr ""
+
+#: templates/partials/header.php:28
+msgid "Search..."
+msgstr ""
+
+#: templates/partials/header.php:36
+msgid "Scan Now"
+msgstr ""
+
+#: templates/partials/sidebar.php:22
+#: templates/screens/sites.php:139
+msgid "Plugins"
+msgstr ""
+
+#: templates/partials/sidebar.php:27
+#: templates/screens/dashboard.php:199
+msgid "Vulnerabilities"
+msgstr ""
+
+#: templates/partials/sidebar.php:32
+#: templates/screens/bulk-actions.php:130
+msgid "Auto-Patch"
+msgstr ""
+
+#: templates/partials/sidebar.php:37
+msgid "Advanced Scan"
+msgstr ""
+
+#: templates/partials/sidebar.php:42
+#: templates/screens/risk-insights.php:108
+msgid "Risk Insights"
+msgstr ""
+
+#: templates/partials/sidebar.php:47
+msgid "Scan Progress"
+msgstr ""
+
+#: templates/partials/sidebar.php:52
+msgid "Alerts"
+msgstr ""
+
+#: templates/partials/sidebar.php:57
+msgid "Analytics"
+msgstr ""
+
+#: templates/partials/sidebar.php:62
+msgid "Reports"
+msgstr ""
+
+#: templates/partials/sidebar.php:75
+msgid "Multi-Site"
+msgstr ""
+
+#: templates/partials/sidebar.php:80
+msgid "Bulk Actions"
+msgstr ""
+
+#: templates/partials/sidebar.php:85
+msgid "Add Site"
+msgstr ""
+
+#: templates/partials/sidebar.php:90
+msgid "Site Detail"
+msgstr ""
+
+#: templates/partials/sidebar.php:98
+msgid "Team"
+msgstr ""
+
+#: templates/partials/sidebar.php:103
+#: templates/screens/integrations.php:133
+msgid "Integrations"
+msgstr ""
+
+#: templates/partials/sidebar.php:108
+msgid "Billing"
+msgstr ""
+
+#: templates/partials/sidebar.php:113
+#: templates/screens/alert-settings.php:64
+msgid "Alert Settings"
+msgstr ""
+
+#: templates/partials/sidebar.php:118
+msgid "Settings"
+msgstr ""
+
+#: templates/partials/sidebar.php:127
+msgid "The Sentinel Protocol"
+msgstr ""
+
+#: templates/partials/sidebar.php:128
+msgid "Mission Control"
+msgstr ""
+
+#: templates/partials/sidebar.php:146
+#: templates/screens/plan-comparison.php:92
+msgid "Agency"
+msgstr ""
+
+#: templates/partials/sidebar.php:163
+msgid "Management"
+msgstr ""
+
+#: templates/partials/sidebar.php:189
+msgid "Sentinel Tier 3"
+msgstr ""
+
+#: templates/screens/add-site.php:14
+msgid "Add New Site — Agency"
+msgstr ""
+
+#: templates/screens/add-site.php:15
+msgid "Site onboarding with URL input, API key generation, connection verification, and initial scan trigger."
+msgstr ""
+
+#: templates/screens/add-site.php:16
+msgid "site onboarding"
+msgstr ""
+
+#: templates/screens/add-site.php:22
+msgid "Identify"
+msgstr ""
+
+#: templates/screens/add-site.php:23
+msgid "Configure"
+msgstr ""
+
+#: templates/screens/add-site.php:24
+msgid "Verify"
+msgstr ""
+
+#: templates/screens/add-site.php:40
+msgid "Return to Sites Inventory"
+msgstr ""
+
+#: templates/screens/add-site.php:45
+msgid "Initialize New Asset"
+msgstr ""
+
+#: templates/screens/add-site.php:46
+msgid "Deploy Sentinel Protocol to a new WordPress environment."
+msgstr ""
+
+#: templates/screens/add-site.php:73
+msgid "Step 1: Domain Discovery"
+msgstr ""
+
+#: templates/screens/add-site.php:74
+msgid "Provide the target WordPress URL or an existing Sentinel API key to begin the automated scan."
+msgstr ""
+
+#: templates/screens/add-site.php:80
+msgid "Site URL / Endpoint"
+msgstr ""
+
+#: templates/screens/add-site.php:85
+msgid "https://agency-client-site.com"
+msgstr ""
+
+#: templates/screens/add-site.php:89
+msgid "Secure SSL protocol detected"
+msgstr ""
+
+#: templates/screens/add-site.php:95
+msgid "OR"
+msgstr ""
+
+#: templates/screens/add-site.php:101
+msgid "Agency API Key (Optional)"
+msgstr ""
+
+#: templates/screens/add-site.php:111
+msgid "Use an Agency API Key to bypass manual plugin installation on the target site."
+msgstr ""
+
+#: templates/screens/add-site.php:126
+msgid "Ready for validation..."
+msgstr ""
+
+#: templates/screens/add-site.php:129
+msgid "Analyze Connection"
+msgstr ""
+
+#: templates/screens/add-site.php:140
+msgid "Pro-Tip for Agencies"
+msgstr ""
+
+#: templates/screens/add-site.php:144
+#, php-format
+msgid "You can bulk-import up to 50 sites simultaneously using a CSV manifest. %s"
+msgstr ""
+
+#: templates/screens/add-site.php:145
+msgid "Download Template"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:14
+#: templates/screens/locked-feature.php:39
+msgid "Advanced Scan View — PRO"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:15
+#: templates/screens/locked-feature.php:40
+msgid "Deep scan configuration, scan type selection, and scheduling for real-time vulnerability intelligence."
+msgstr ""
+
+#: templates/screens/advanced-scan.php:16
+#: templates/screens/locked-feature.php:41
+msgid "advanced deep scanning"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:23
+#: templates/screens/alert-settings.php:29
+msgid "Critical Threats"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:30
+msgid "High Severity"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:37
+msgid "Active Patches"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:44
+msgid "Global Health"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:57
+msgid "Remote Code Execution in OpenSSL v3.1.2"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:66
+msgid "Cross-Site Scripting (XSS) in Login Module"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:75
+msgid "Dependency Vulnerability in 'axios' package"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:84
+msgid "SQL Injection in User Profile Controller"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:97
+msgid "Pro Console"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:99
+msgid "Advanced Scan View"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:100
+msgid "Real-time vulnerability intelligence across 148 federated nodes. Monitor, triage, and patch critical infrastructure vulnerabilities from a single pane of glass."
+msgstr ""
+
+#: templates/screens/advanced-scan.php:105
+msgid "Export CSV"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:109
+msgid "Force Re-scan"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:131
+msgid "Search by vulnerability ID, name, or domain..."
+msgstr ""
+
+#: templates/screens/advanced-scan.php:135
+msgid "Severity:"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:137
+msgid "All Severities"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:138
+msgid "Critical (CVSS 9.0+)"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:139
+msgid "High (7.0 - 8.9)"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:140
+msgid "Medium (4.0 - 6.9)"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:141
+msgid "Low (0.1 - 3.9)"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:145
+msgid "Status:"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:147
+msgid "Active Vulnerable"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:148
+msgid "Patched/Fixed"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:149
+msgid "Ignored/Whitelisted"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:150
+msgid "Pending Verification"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:154
+msgid "Range:"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:157
+#: templates/screens/analytics.php:22
+msgid "Last 30 Days"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:172
+#: templates/screens/analytics.php:170
+msgid "Severity"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:175
+msgid "Vulnerability ID / Name"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:177
+msgid "Affected Asset"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:178
+msgid "Detection Date"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:179
+#: templates/screens/auto-patch.php:187
+#: templates/screens/billing.php:117
+#: templates/screens/plugins.php:125
+#: templates/screens/plugins.php:156
+#: templates/screens/sites.php:137
+#: templates/screens/team-management.php:163
+msgid "Status"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:180
+#: templates/screens/multi-site-dashboard.php:207
+#: templates/screens/plugins.php:158
+#: templates/screens/reports.php:143
+#: templates/screens/sites.php:141
+#: templates/screens/team-management.php:165
+msgid "Actions"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:203
+#: templates/screens/plugins.php:75
+msgid "Vulnerable"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:208
+#: templates/screens/vulnerabilities.php:247
+msgid "Patched"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:213
+msgid "Ignored"
+msgstr ""
+
+#: templates/screens/advanced-scan.php:241
+msgid "Showing 1 to 25 of 1,482 vulnerabilities"
+msgstr ""
+
+#: templates/screens/alert-settings.php:14
+#: templates/screens/locked-feature.php:34
+msgid "Alert Settings — PRO"
+msgstr ""
+
+#: templates/screens/alert-settings.php:15
+#: templates/screens/locked-feature.php:35
+msgid "Hyper-granular alert routing with severity-based triggers across premium channels like SMS, Slack, and Voice."
+msgstr ""
+
+#: templates/screens/alert-settings.php:16
+#: templates/screens/locked-feature.php:36
+msgid "custom alert routing"
+msgstr ""
+
+#: templates/screens/alert-settings.php:21
+msgid "Mail"
+msgstr ""
+
+#: templates/screens/alert-settings.php:22
+msgid "Slack"
+msgstr ""
+
+#: templates/screens/alert-settings.php:23
+msgid "SMS"
+msgstr ""
+
+#: templates/screens/alert-settings.php:24
+msgid "Voice"
+msgstr ""
+
+#: templates/screens/alert-settings.php:31
+msgid "All Channels"
+msgstr ""
+
+#: templates/screens/alert-settings.php:37
+msgid "Warnings"
+msgstr ""
+
+#: templates/screens/alert-settings.php:39
+msgid "Multi-Channel"
+msgstr ""
+
+#: templates/screens/alert-settings.php:45
+msgid "Informational"
+msgstr ""
+
+#: templates/screens/alert-settings.php:47
+msgid "Email Only"
+msgstr ""
+
+#: templates/screens/alert-settings.php:63
+msgid "Notification Infrastructure"
+msgstr ""
+
+#: templates/screens/alert-settings.php:64
+#: templates/screens/risk-insights.php:108
+msgid "PRO"
+msgstr ""
+
+#: templates/screens/alert-settings.php:65
+msgid "Configure hyper-granular routing for your security event notifications. Deploy severity-based triggers across premium channels like SMS and Discord to maintain zero-latency response times."
+msgstr ""
+
+#: templates/screens/alert-settings.php:81
+msgid "Status: Active"
+msgstr ""
+
+#: templates/screens/alert-settings.php:86
+msgid "Slack Enterprise"
+msgstr ""
+
+#: templates/screens/alert-settings.php:87
+msgid "Instant push to #security-ops with full JSON payloads."
+msgstr ""
+
+#: templates/screens/alert-settings.php:91
+#: templates/screens/alert-settings.php:124
+msgid "Enable Channel"
+msgstr ""
+
+#: templates/screens/alert-settings.php:98
+msgid "Interactive Actions"
+msgstr ""
+
+#: templates/screens/alert-settings.php:114
+msgid "Status: Standby"
+msgstr ""
+
+#: templates/screens/alert-settings.php:119
+msgid "Discord Webhook"
+msgstr ""
+
+#: templates/screens/alert-settings.php:120
+msgid "Community-grade alerting for development team syncs."
+msgstr ""
+
+#: templates/screens/alert-settings.php:142
+msgid "SMS & Voice Routing"
+msgstr ""
+
+#: templates/screens/alert-settings.php:144
+msgid "Direct carrier-grade SMS and automated voice calls for emergency triage. Bypasses DND protocols on registered devices."
+msgstr ""
+
+#: templates/screens/alert-settings.php:146
+msgid "Configure Numbers"
+msgstr ""
+
+#: templates/screens/alert-settings.php:147
+msgid "Test Protocol"
+msgstr ""
+
+#: templates/screens/alert-settings.php:152
+msgid "SMS Frequency"
+msgstr ""
+
+#: templates/screens/alert-settings.php:153
+msgid "Unlimited (PRO)"
+msgstr ""
+
+#: templates/screens/alert-settings.php:161
+msgid "High-volume alerts will be automatically batched to prevent carrier throttling."
+msgstr ""
+
+#: templates/screens/alert-settings.php:173
+msgid "Routing Logic"
+msgstr ""
+
+#: templates/screens/alert-settings.php:209
+msgid "PRO Feature Enabled"
+msgstr ""
+
+#: templates/screens/alert-settings.php:210
+msgid "Smart Routing is actively analyzing your historical alert volume to optimize channel selection."
+msgstr ""
+
+#: templates/screens/alert-settings.php:218
+msgid "Active Webhooks"
+msgstr ""
+
+#: templates/screens/alert-settings.php:232
+msgid "+ Add Custom Webhook"
+msgstr ""
+
+#: templates/screens/alert-settings.php:243
+msgid "AES-256 Encrypted Configuration"
+msgstr ""
+
+#: templates/screens/alert-settings.php:246
+msgid "Revert Changes"
+msgstr ""
+
+#: templates/screens/alert-settings.php:247
+msgid "Propagate Configuration"
+msgstr ""
+
+#: templates/screens/alerts.php:16
+msgid "Security Timeline"
+msgstr ""
+
+#: templates/screens/alerts.php:17
+msgid "Real-time surveillance of network integrity and threat vectors."
+msgstr ""
+
+#: templates/screens/alerts.php:22
+#: templates/screens/dashboard.php:218
+msgid "Clear All"
+msgstr ""
+
+#: templates/screens/alerts.php:32
+msgid "Critical (12)"
+msgstr ""
+
+#: templates/screens/alerts.php:36
+msgid "Warning (28)"
+msgstr ""
+
+#: templates/screens/alerts.php:40
+msgid "Resolved (142)"
+msgstr ""
+
+#: templates/screens/alerts.php:45
+#: templates/screens/upgrade-success.php:70
+msgid "Live"
+msgstr ""
+
+#: templates/screens/alerts.php:46
+msgid "History"
+msgstr ""
+
+#: templates/screens/alerts.php:64
+msgid "SQL Injection Attempt"
+msgstr ""
+
+#: templates/screens/alerts.php:65
+msgid "Malicious Payload Blocked at API entry point /v1/auth"
+msgstr ""
+
+#: templates/screens/alerts.php:68
+#: templates/screens/alerts.php:94
+#: templates/screens/alerts.php:120
+#: templates/screens/alerts.php:146
+#: templates/screens/alerts.php:172
+#: templates/screens/analytics.php:169
+msgid "Source Node"
+msgstr ""
+
+#: templates/screens/alerts.php:69
+#: templates/screens/risk-insights.php:228
+msgid "Blocked"
+msgstr ""
+
+#: templates/screens/alerts.php:72
+#: templates/screens/alerts.php:98
+#: templates/screens/alerts.php:124
+#: templates/screens/alerts.php:150
+#: templates/screens/alerts.php:176
+msgid "Time Triggered"
+msgstr ""
+
+#: templates/screens/alerts.php:73
+msgid "2 minutes ago"
+msgstr ""
+
+#: templates/screens/alerts.php:90
+msgid "Brute Force Detected"
+msgstr ""
+
+#: templates/screens/alerts.php:91
+msgid "Multiple failed SSH login attempts detected on staging"
+msgstr ""
+
+#: templates/screens/alerts.php:95
+msgid "Throttled"
+msgstr ""
+
+#: templates/screens/alerts.php:99
+#: templates/screens/multi-site-dashboard.php:52
+msgid "14 minutes ago"
+msgstr ""
+
+#: templates/screens/alerts.php:116
+msgid "Unauthorized Data Export"
+msgstr ""
+
+#: templates/screens/alerts.php:117
+msgid "Abnormal egress traffic volume detected from DB-Cluster-02"
+msgstr ""
+
+#: templates/screens/alerts.php:121
+msgid "Isolated"
+msgstr ""
+
+#: templates/screens/alerts.php:125
+msgid "38 minutes ago"
+msgstr ""
+
+#: templates/screens/alerts.php:142
+msgid "SSL Certificate Expiry"
+msgstr ""
+
+#: templates/screens/alerts.php:143
+msgid "Production SSL for *.domain.com expires in 48 hours"
+msgstr ""
+
+#: templates/screens/alerts.php:151
+msgid "1 hour ago"
+msgstr ""
+
+#: templates/screens/alerts.php:168
+msgid "Malware Signature Match"
+msgstr ""
+
+#: templates/screens/alerts.php:169
+msgid "Known Cobalt Strike beacon signature detected in memory dump"
+msgstr ""
+
+#: templates/screens/alerts.php:173
+#: templates/screens/analytics.php:180
+#: templates/screens/bulk-actions.php:55
+#: templates/screens/dashboard.php:44
+#: templates/screens/multi-site-dashboard.php:61
+#: templates/screens/risk-insights.php:59
+#: templates/screens/sites.php:35
+#: templates/screens/sites.php:71
+msgid "Critical"
+msgstr ""
+
+#: templates/screens/alerts.php:177
+msgid "3 hours ago"
+msgstr ""
+
+#: templates/screens/alerts.php:194
+msgid "Mean Time to Detection"
+msgstr ""
+
+#: templates/screens/alerts.php:204
+msgid "Auto-Remediated"
+msgstr ""
+
+#: templates/screens/alerts.php:214
+msgid "Total Scan Depth"
+msgstr ""
+
+#: templates/screens/alerts.php:227
+msgid "Deploy Lockdown"
+msgstr ""
+
+#: templates/screens/analytics.php:16
+msgid "Analytics Engine"
+msgstr ""
+
+#: templates/screens/analytics.php:17
+msgid "Advanced heuristic analysis and vulnerability trend mapping across the global node infrastructure."
+msgstr ""
+
+#: templates/screens/analytics.php:41
+msgid "Threat Trajectory"
+msgstr ""
+
+#: templates/screens/analytics.php:42
+msgid "Risk Score Over Time"
+msgstr ""
+
+#: templates/screens/analytics.php:47
+msgid "Baseline"
+msgstr ""
+
+#: templates/screens/analytics.php:51
+#: templates/screens/multi-site-dashboard.php:31
+#: templates/screens/risk-insights.php:29
+#: templates/screens/site-detail.php:173
+msgid "Active Threats"
+msgstr ""
+
+#: templates/screens/analytics.php:58
+msgid "100 (Critical)"
+msgstr ""
+
+#: templates/screens/analytics.php:88
+msgid "Threat Composition"
+msgstr ""
+
+#: templates/screens/analytics.php:98
+msgid "Total Vectors"
+msgstr ""
+
+#: templates/screens/analytics.php:105
+msgid "Critical Injection"
+msgstr ""
+
+#: templates/screens/analytics.php:112
+msgid "Cross-Site Scripting"
+msgstr ""
+
+#: templates/screens/analytics.php:119
+msgid "Auth Bypass"
+msgstr ""
+
+#: templates/screens/analytics.php:128
+msgid "Remediation Efficiency"
+msgstr ""
+
+#: templates/screens/analytics.php:144
+msgid "Optimal"
+msgstr ""
+
+#: templates/screens/analytics.php:149
+msgid "Patch Success Rate"
+msgstr ""
+
+#: templates/screens/analytics.php:150
+msgid "842 of 915 assets secured in last sweep"
+msgstr ""
+
+#: templates/screens/analytics.php:157
+msgid "Heuristic Event Log"
+msgstr ""
+
+#: templates/screens/analytics.php:159
+msgid "View Full Stream"
+msgstr ""
+
+#: templates/screens/analytics.php:167
+msgid "Timestamp"
+msgstr ""
+
+#: templates/screens/analytics.php:168
+msgid "Incident Type"
+msgstr ""
+
+#: templates/screens/analytics.php:171
+#: templates/screens/auto-patch.php:189
+msgid "Action"
+msgstr ""
+
+#: templates/screens/analytics.php:177
+msgid "SQL Mapping Attempt"
+msgstr ""
+
+#: templates/screens/analytics.php:190
+msgid "SSH Brute Force"
+msgstr ""
+
+#: templates/screens/analytics.php:193
+#: templates/screens/vulnerabilities.php:171
+msgid "High"
+msgstr ""
+
+#: templates/screens/analytics.php:203
+msgid "Directory Traversal"
+msgstr ""
+
+#: templates/screens/analytics.php:206
+msgid "Medium"
+msgstr ""
+
+#: templates/screens/analytics.php:269
+msgid "Global Infrastructure Monitor"
+msgstr ""
+
+#: templates/screens/analytics.php:271
+msgid "Real-time health telemetry across 14 global data centers. All systems operating within normal parameters."
+msgstr ""
+
+#: templates/screens/analytics.php:278
+msgid "Launch Visualizer"
+msgstr ""
+
+#: templates/screens/auto-patch.php:33
+msgid "Auto-Patch Center"
+msgstr ""
+
+#: templates/screens/auto-patch.php:35
+msgid "Autonomous vulnerability remediation. The Sentinel Protocol monitors plugin and core weaknesses in real-time, deploying verified patches before exploitation can occur."
+msgstr ""
+
+#: templates/screens/auto-patch.php:42
+msgid "System Status"
+msgstr ""
+
+#: templates/screens/auto-patch.php:43
+msgid "Auto-Patch Enable"
+msgstr ""
+
+#: templates/screens/auto-patch.php:63
+msgid "Deployment Rules"
+msgstr ""
+
+#: templates/screens/auto-patch.php:73
+#: templates/screens/plugins.php:109
+msgid "Critical Only"
+msgstr ""
+
+#: templates/screens/auto-patch.php:74
+msgid "Only patch CVEs with a score of 9.0 or higher instantly."
+msgstr ""
+
+#: templates/screens/auto-patch.php:83
+msgid "All Vulnerabilities"
+msgstr ""
+
+#: templates/screens/auto-patch.php:84
+msgid "Automate patches for all known security flaws regardless of severity."
+msgstr ""
+
+#: templates/screens/auto-patch.php:89
+msgid "Integrity Checks"
+msgstr ""
+
+#: templates/screens/auto-patch.php:94
+msgid "Backup Before Patch"
+msgstr ""
+
+#: templates/screens/auto-patch.php:105
+msgid "Post-Patch Scan"
+msgstr ""
+
+#: templates/screens/auto-patch.php:157
+msgid "Protocol Active"
+msgstr ""
+
+#: templates/screens/auto-patch.php:158
+msgid "Last Rule Sync: 2m ago"
+msgstr ""
+
+#: templates/screens/auto-patch.php:172
+msgid "Patch Queue"
+msgstr ""
+
+#: templates/screens/auto-patch.php:173
+msgid "Real-time status of current and past operations"
+msgstr ""
+
+#: templates/screens/auto-patch.php:176
+msgid "Export Log"
+msgstr ""
+
+#: templates/screens/auto-patch.php:177
+msgid "Clear Finished"
+msgstr ""
+
+#: templates/screens/auto-patch.php:185
+msgid "Asset / Plugin"
+msgstr ""
+
+#: templates/screens/auto-patch.php:186
+msgid "CVE ID"
+msgstr ""
+
+#: templates/screens/auto-patch.php:188
+msgid "Deployment Date"
+msgstr ""
+
+#: templates/screens/auto-patch.php:197
+msgid "No pending patches"
+msgstr ""
+
+#: templates/screens/auto-patch.php:198
+msgid "All plugins are up to date. Run a scan to check for new updates."
+msgstr ""
+
+#: templates/screens/auto-patch.php:217
+#, php-format
+msgid "%d vulnerability"
+msgid_plural "%d vulnerabilities"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/screens/auto-patch.php:218
+msgid "Version update"
+msgstr ""
+
+#: templates/screens/auto-patch.php:229
+msgid "Pending"
+msgstr ""
+
+#: templates/screens/auto-patch.php:232
+msgid "Awaiting approval"
+msgstr ""
+
+#: templates/screens/auto-patch.php:235
+msgid "Apply Now"
+msgstr ""
+
+#: templates/screens/auto-patch.php:249
+#, php-format
+msgid "%d pending patches in queue."
+msgstr ""
+
+#: templates/screens/auto-patch.php:280
+msgid "Safe Mode Enabled"
+msgstr ""
+
+#: templates/screens/auto-patch.php:283
+msgid "Avg. Patch Success Rate"
+msgstr ""
+
+#: templates/screens/auto-patch.php:295
+msgid "High Velocity"
+msgstr ""
+
+#: templates/screens/auto-patch.php:298
+msgid "Deployment Reaction Time"
+msgstr ""
+
+#: templates/screens/auto-patch.php:316
+msgid "Sentinel AI"
+msgstr ""
+
+#: templates/screens/auto-patch.php:319
+msgid "Exploit Attempts Neutralized"
+msgstr ""
+
+#: templates/screens/auto-patch.php:321
+msgid "View Threat Log"
+msgstr ""
+
+#: templates/screens/billing.php:15
+msgid "Billing Dashboard"
+msgstr ""
+
+#: templates/screens/billing.php:16
+msgid "Manage your subscription architecture, monitor resource allocation, and analyze transactional history within the bastion."
+msgstr ""
+
+#: templates/screens/billing.php:29
+msgid "Active Plan"
+msgstr ""
+
+#: templates/screens/billing.php:31
+msgid "Free Tier"
+msgstr ""
+
+#: templates/screens/billing.php:32
+msgid "Your current infrastructure is operating on the standard protection layer. Upgrade to unlock advanced heuristic analysis."
+msgstr ""
+
+#: templates/screens/billing.php:34
+msgid "Next Billing Date:"
+msgstr ""
+
+#: templates/screens/billing.php:34
+msgid "N/A"
+msgstr ""
+
+#: templates/screens/billing.php:36
+msgid "UPGRADE TO PRO"
+msgstr ""
+
+#: templates/screens/billing.php:50
+msgid "Site Allocation"
+msgstr ""
+
+#: templates/screens/billing.php:54
+msgid "/ 3 Sites"
+msgstr ""
+
+#: templates/screens/billing.php:61
+msgid "33% capacity utilized"
+msgstr ""
+
+#: templates/screens/billing.php:70
+msgid "Monthly Scans"
+msgstr ""
+
+#: templates/screens/billing.php:74
+msgid "/ 100 scans"
+msgstr ""
+
+#: templates/screens/billing.php:81
+msgid "Next reset: Oct 14, 2023"
+msgstr ""
+
+#: templates/screens/billing.php:88
+msgid "Advanced Reporting"
+msgstr ""
+
+#: templates/screens/billing.php:89
+msgid "Unlock detailed PDF vulnerability reports and automated site patching with a premium plan."
+msgstr ""
+
+#: templates/screens/billing.php:92
+msgid "VIEW PLANS"
+msgstr ""
+
+#: templates/screens/billing.php:102
+msgid "Billing History"
+msgstr ""
+
+#: templates/screens/billing.php:105
+msgid "Filter History"
+msgstr ""
+
+#: templates/screens/billing.php:114
+msgid "Transaction Date"
+msgstr ""
+
+#: templates/screens/billing.php:115
+msgid "Plan Detail"
+msgstr ""
+
+#: templates/screens/billing.php:116
+msgid "Amount"
+msgstr ""
+
+#: templates/screens/billing.php:118
+msgid "Invoice"
+msgstr ""
+
+#: templates/screens/billing.php:138
+msgid "Processed"
+msgstr ""
+
+#: templates/screens/billing.php:144
+msgid "PDF"
+msgstr ""
+
+#: templates/screens/billing.php:160
+msgid "Payment Methods"
+msgstr ""
+
+#: templates/screens/billing.php:161
+msgid "+ ADD NEW"
+msgstr ""
+
+#: templates/screens/billing.php:168
+msgid "Visa ending in 4242"
+msgstr ""
+
+#: templates/screens/billing.php:169
+msgid "Expires 12/26"
+msgstr ""
+
+#: templates/screens/billing.php:171
+msgid "DEFAULT"
+msgstr ""
+
+#: templates/screens/billing.php:177
+msgid "Billing Contact"
+msgstr ""
+
+#: templates/screens/billing.php:180
+msgid "Admin Email"
+msgstr ""
+
+#: templates/screens/billing.php:184
+msgid "Company Address"
+msgstr ""
+
+#: templates/screens/billing.php:185
+msgid "101 Security Plaza, Cyber District"
+msgstr ""
+
+#: templates/screens/billing.php:185
+msgid "SF, California 94105"
+msgstr ""
+
+#: templates/screens/billing.php:188
+msgid "EDIT DETAILS"
+msgstr ""
+
+#: templates/screens/billing.php:197
+msgid "Secure the Perimeter with Enterprise Fleet"
+msgstr ""
+
+#: templates/screens/billing.php:198
+msgid "Get unlimited site protection, 24/7 incident response, and custom heuristic modeling starting at $99/mo."
+msgstr ""
+
+#: templates/screens/billing.php:201
+msgid "TALK TO SALES"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:14
+msgid "Bulk Operations — Agency"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:15
+msgid "Fleet-wide security operations: mass plugin updates, global scans, and coordinated patching across all managed sites."
+msgstr ""
+
+#: templates/screens/bulk-actions.php:16
+msgid "bulk fleet operations"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:23
+msgid "Critical Sites"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:28
+msgid "Updates Pending"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:37
+msgid "Client: GMN Corp • Tag: Enterprise"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:42
+#: templates/screens/multi-site-dashboard.php:48
+#: templates/screens/multi-site-dashboard.php:87
+#: templates/screens/site-detail.php:234
+msgid "Secure"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:45
+msgid "2h ago"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:50
+msgid "CVE-2023-4412 Detected"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:58
+msgid "14m ago"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:63
+msgid "Client: Personal • Tag: Design"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:68
+#: templates/screens/multi-site-dashboard.php:74
+#: templates/screens/vulnerabilities.php:218
+msgid "Warning"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:71
+msgid "1d ago"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:82
+msgid "Bulk Agency Operations"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:83
+msgid "Manage security protocols across 142 active WordPress installations."
+msgstr ""
+
+#: templates/screens/bulk-actions.php:100
+msgid "Filter sites by URL or Tag..."
+msgstr ""
+
+#: templates/screens/bulk-actions.php:104
+msgid "ALL TAGS"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:108
+msgid "CRITICAL ONLY"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:114
+#, php-format
+msgid "Showing %1$s of %2$s Sites"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:127
+msgid "Site Name / URL"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:128
+#: templates/screens/dashboard.php:163
+msgid "Security Score"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:129
+msgid "Threat Level"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:131
+#: templates/screens/dashboard.php:208
+#: templates/screens/multi-site-dashboard.php:206
+#: templates/screens/sites.php:140
+msgid "Last Scan"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:173
+msgid "LOAD 50 MORE SITES"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:182
+msgid "Selection Active"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:183
+msgid "42 Sites Selected"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:187
+msgid "Status: Ready to deploy global patches"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:193
+msgid "Update All Plugins"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:197
+msgid "Patch All Critical"
+msgstr ""
+
+#: templates/screens/bulk-actions.php:201
+msgid "RUN GLOBAL SCAN"
+msgstr ""
+
+#: templates/screens/checkout.php:16
+#: templates/screens/plan-comparison.php:48
+msgid "Pro Sentinel"
+msgstr ""
+
+#: templates/screens/checkout.php:18
+#: templates/screens/checkout.php:24
+msgid "Monthly Billing Cycle"
+msgstr ""
+
+#: templates/screens/checkout.php:22
+#: templates/screens/plan-comparison.php:65
+msgid "Agency Bastion"
+msgstr ""
+
+#: templates/screens/checkout.php:32
+msgid "Unlimited Auto-Patching"
+msgstr ""
+
+#: templates/screens/checkout.php:33
+msgid "Real-time Advanced Analytics"
+msgstr ""
+
+#: templates/screens/checkout.php:34
+msgid "24/7 Priority Bastion Support"
+msgstr ""
+
+#: templates/screens/checkout.php:35
+msgid "Vulnerability Scanning (Hourly)"
+msgstr ""
+
+#: templates/screens/checkout.php:47
+msgid "Finalize Subscription"
+msgstr ""
+
+#: templates/screens/checkout.php:48
+msgid "Secure your infrastructure with enterprise-grade sentinel protection."
+msgstr ""
+
+#: templates/screens/checkout.php:55
+msgid "Payment Method"
+msgstr ""
+
+#: templates/screens/checkout.php:60
+msgid "Card Information"
+msgstr ""
+
+#: templates/screens/checkout.php:73
+msgid "Cardholder Name"
+msgstr ""
+
+#: templates/screens/checkout.php:74
+msgid "e.g. Alexander Vance"
+msgstr ""
+
+#: templates/screens/checkout.php:77
+msgid "Country"
+msgstr ""
+
+#: templates/screens/checkout.php:79
+msgid "United States"
+msgstr ""
+
+#: templates/screens/checkout.php:80
+msgid "United Kingdom"
+msgstr ""
+
+#: templates/screens/checkout.php:81
+msgid "Germany"
+msgstr ""
+
+#: templates/screens/checkout.php:82
+msgid "Singapore"
+msgstr ""
+
+#: templates/screens/checkout.php:93
+msgid "Billing Address"
+msgstr ""
+
+#: templates/screens/checkout.php:97
+msgid "Street Address"
+msgstr ""
+
+#: templates/screens/checkout.php:99
+msgid "City"
+msgstr ""
+
+#: templates/screens/checkout.php:100
+msgid "State / Prov"
+msgstr ""
+
+#: templates/screens/checkout.php:101
+msgid "ZIP / Post"
+msgstr ""
+
+#: templates/screens/checkout.php:109
+msgid "Subscribe Now"
+msgstr ""
+
+#. translators: %s: plan total price
+#: templates/screens/checkout.php:116
+#, php-format
+msgid "By clicking \"Subscribe Now\", you agree to Sentinel Protocol's Terms of Service and Privacy Policy. You will be charged %s today and monthly thereafter."
+msgstr ""
+
+#: templates/screens/checkout.php:135
+msgid "Plan Summary"
+msgstr ""
+
+#: templates/screens/checkout.php:144
+msgid "/month"
+msgstr ""
+
+#: templates/screens/checkout.php:159
+msgid "Subtotal"
+msgstr ""
+
+#: templates/screens/checkout.php:163
+msgid "Tax (0%)"
+msgstr ""
+
+#: templates/screens/checkout.php:167
+msgid "Due Today"
+msgstr ""
+
+#: templates/screens/checkout.php:178
+msgid "Encryption"
+msgstr ""
+
+#: templates/screens/checkout.php:179
+msgid "AES-256 SSL"
+msgstr ""
+
+#: templates/screens/checkout.php:185
+msgid "Guaranteed"
+msgstr ""
+
+#: templates/screens/checkout.php:186
+msgid "30-Day Policy"
+msgstr ""
+
+#: templates/screens/checkout.php:193
+msgid "\"The sentinel protocol deployment reduced our response time by 84% in the first quarter. Exceptional ROI.\""
+msgstr ""
+
+#: templates/screens/checkout.php:198
+msgid "— Marcus Chen, CTO at Neuralinka"
+msgstr ""
+
+#: templates/screens/dashboard.php:38
+msgid "Excellent"
+msgstr ""
+
+#: templates/screens/dashboard.php:40
+msgid "Good"
+msgstr ""
+
+#: templates/screens/dashboard.php:42
+msgid "Needs Attention"
+msgstr ""
+
+#: templates/screens/dashboard.php:65
+msgid "WPScan API Key Required"
+msgstr ""
+
+#: templates/screens/dashboard.php:66
+msgid "Enter your WPScan API key in Settings to enable vulnerability scanning."
+msgstr ""
+
+#: templates/screens/dashboard.php:70
+msgid "Go to Settings"
+msgstr ""
+
+#. translators: %d: number of vulnerabilities
+#: templates/screens/dashboard.php:87
+#, php-format
+msgid "%d Critical Vulnerability Found"
+msgid_plural "%d Critical Vulnerabilities Found"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/screens/dashboard.php:91
+msgid "Review and patch affected plugins immediately."
+msgstr ""
+
+#: templates/screens/dashboard.php:95
+#: templates/screens/error-states.php:139
+msgid "Fix Now"
+msgstr ""
+
+#: templates/screens/dashboard.php:107
+msgid "All Clear — No Vulnerabilities Detected"
+msgstr ""
+
+#: templates/screens/dashboard.php:108
+msgid "Your WordPress installation looks secure. Keep scanning regularly."
+msgstr ""
+
+#: templates/screens/dashboard.php:121
+msgid "Risk over Time"
+msgstr ""
+
+#: templates/screens/dashboard.php:122
+msgid "Trend analysis of historical security posture"
+msgstr ""
+
+#: templates/screens/dashboard.php:125
+msgid "7 Days"
+msgstr ""
+
+#: templates/screens/dashboard.php:126
+msgid "30 Days"
+msgstr ""
+
+#: templates/screens/dashboard.php:151
+msgid "Mon"
+msgstr ""
+
+#: templates/screens/dashboard.php:152
+msgid "Tue"
+msgstr ""
+
+#: templates/screens/dashboard.php:153
+msgid "Wed"
+msgstr ""
+
+#: templates/screens/dashboard.php:154
+msgid "Thu"
+msgstr ""
+
+#: templates/screens/dashboard.php:155
+msgid "Fri"
+msgstr ""
+
+#: templates/screens/dashboard.php:156
+msgid "Sat"
+msgstr ""
+
+#: templates/screens/dashboard.php:157
+msgid "Sun (Today)"
+msgstr ""
+
+#: templates/screens/dashboard.php:177
+msgid "+12% vs last week"
+msgstr ""
+
+#: templates/screens/dashboard.php:179
+msgid "Automatic patches increased stability over the last 48h."
+msgstr ""
+
+#: templates/screens/dashboard.php:190
+msgid "Plugins Scanned"
+msgstr ""
+
+#: templates/screens/dashboard.php:217
+msgid "Security Events Feed"
+msgstr ""
+
+#: templates/screens/dashboard.php:221
+msgid "Loading events..."
+msgstr ""
+
+#: templates/screens/dashboard.php:229
+msgid "Immediate Controls"
+msgstr ""
+
+#: templates/screens/dashboard.php:230
+msgid "Run manual operations on the entire fleet."
+msgstr ""
+
+#: templates/screens/dashboard.php:237
+msgid "Full Fleet Scan"
+msgstr ""
+
+#. translators: %d: total plugin count
+#: templates/screens/dashboard.php:241
+#, php-format
+msgid "Deep scan of all %d installed plugins"
+msgstr ""
+
+#: templates/screens/dashboard.php:253
+msgid "Patch All Criticals"
+msgstr ""
+
+#: templates/screens/dashboard.php:254
+msgid "Deploy fixes to all known vulnerabilities"
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:22
+msgid "Downgrade Warning"
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:26
+msgid "Are you sure you want to leave the Digital Bastion?"
+msgstr ""
+
+#. translators: %s: plan name
+#: templates/screens/downgrade-warning.php:33
+#, php-format
+msgid "Downgrading to the %s will dismantle your advanced security infrastructure and expose your fleet to automated threats."
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:34
+msgid "Starter Plan"
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:45
+msgid "Auto-Patching"
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:46
+msgid "Vulnerabilities will no longer be sealed automatically. Manual intervention required."
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:50
+msgid "Agency Dashboard"
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:51
+msgid "Centralized control for multiple client sites will be permanently disabled."
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:55
+msgid "365-Day Logs"
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:56
+msgid "Audit trails will be purged after 24 hours, hindering forensic investigations."
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:60
+msgid "Priority Support"
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:61
+msgid "Access to our elite security engineering team will be restricted."
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:86
+msgid "Impact Summary"
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:92
+msgid "Current Fleet"
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:93
+msgid "12 Active Sites"
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:97
+msgid "Reduced To"
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:98
+msgid "1 Site Only"
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:104
+msgid "Warning:"
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:105
+msgid "11 sites will be disconnected from the Sentinel Protocol. Security scans, firewall rules, and malware protection will cease immediately on those domains."
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:112
+msgid "Keep My Enterprise Plan"
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:116
+msgid "Confirm Downgrade"
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:121
+msgid "By confirming, you acknowledge the immediate loss of all premium protection features and data retention."
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:132
+msgid "Have questions?"
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:133
+msgid "Talk to a security architect before you leave."
+msgstr ""
+
+#: templates/screens/downgrade-warning.php:134
+msgid "Start Consultation"
+msgstr ""
+
+#: templates/screens/error-states.php:18
+msgid "Backup Buffer Full"
+msgstr ""
+
+#: templates/screens/error-states.php:19
+msgid "The archival log partition is reaching capacity. Oldest entries will be purged."
+msgstr ""
+
+#: templates/screens/error-states.php:27
+msgid "Expired Credentials"
+msgstr ""
+
+#: templates/screens/error-states.php:28
+msgid "Auth token for 'Amazon S3 Bucket: Assets' has expired. Refresh required."
+msgstr ""
+
+#: templates/screens/error-states.php:38
+msgid "System Interruptions"
+msgstr ""
+
+#: templates/screens/error-states.php:39
+msgid "The Sentinel has encountered unexpected resistance. Monitor the status of global operations and resolve critical system faults."
+msgstr ""
+
+#: templates/screens/error-states.php:51
+msgid "Critical Fault"
+msgstr ""
+
+#: templates/screens/error-states.php:53
+msgid "Core Integrity Scan Failed"
+msgstr ""
+
+#: templates/screens/error-states.php:57
+#, php-format
+msgid "The automated heuristic scan was terminated prematurely by a kernel-level exception. Security protocols for %s are currently unverified."
+msgstr ""
+
+#: templates/screens/error-states.php:63
+msgid "Error ID: 0x882_SENTINEL_SCAN_TIMED_OUT"
+msgstr ""
+
+#: templates/screens/error-states.php:68
+msgid "Retry Scan"
+msgstr ""
+
+#: templates/screens/error-states.php:71
+msgid "View Log Details"
+msgstr ""
+
+#: templates/screens/error-states.php:91
+msgid "API Gateway Timeout"
+msgstr ""
+
+#: templates/screens/error-states.php:92
+msgid "Global intelligence feed is unresponsive. Remote synchronization of threat signatures is temporarily suspended."
+msgstr ""
+
+#: templates/screens/error-states.php:96
+msgid "Reconnect Service"
+msgstr ""
+
+#: templates/screens/error-states.php:98
+msgid "Last heartbeat detected 14m ago"
+msgstr ""
+
+#: templates/screens/error-states.php:113
+msgid "Satellite Uplink Offline"
+msgstr ""
+
+#: templates/screens/error-states.php:114
+msgid "Unable to establish a secure handshake with the primary DNS firewall. All outbound traffic filtered through emergency sandbox."
+msgstr ""
+
+#: templates/screens/error-states.php:117
+msgid "Check Network"
+msgstr ""
+
+#: templates/screens/error-states.php:160
+msgid "System Lockdown Engaged"
+msgstr ""
+
+#: templates/screens/error-states.php:161
+msgid "Due to multiple failed authentication attempts from suspicious nodes, all non-essential administrative functions have been suspended for your protection."
+msgstr ""
+
+#: templates/screens/error-states.php:164
+msgid "Initiate Recovery Protocol"
+msgstr ""
+
+#: templates/screens/error-states.php:167
+msgid "I am not under attack"
+msgstr ""
+
+#: templates/screens/integrations.php:14
+msgid "Integrations Hub — Agency"
+msgstr ""
+
+#: templates/screens/integrations.php:15
+msgid "Connect Slack, Discord, JIRA, PagerDuty, and 20+ tools to automate alerts and orchestrate threat responses."
+msgstr ""
+
+#: templates/screens/integrations.php:16
+msgid "integration connectors"
+msgstr ""
+
+#: templates/screens/integrations.php:23
+msgid "Slack Notifications"
+msgstr ""
+
+#: templates/screens/integrations.php:29
+msgid "Data Exports"
+msgstr ""
+
+#: templates/screens/integrations.php:37
+msgid "All Connectors"
+msgstr ""
+
+#: templates/screens/integrations.php:38
+msgid "Messaging"
+msgstr ""
+
+#: templates/screens/integrations.php:39
+msgid "Storage"
+msgstr ""
+
+#: templates/screens/integrations.php:40
+msgid "Security Tools"
+msgstr ""
+
+#: templates/screens/integrations.php:49
+msgid "Real-time security alerts sent directly to your workspace channels."
+msgstr ""
+
+#: templates/screens/integrations.php:51
+msgid "Manage Settings"
+msgstr ""
+
+#: templates/screens/integrations.php:59
+msgid "Rich-embed notifications for community management and IT teams."
+msgstr ""
+
+#: templates/screens/integrations.php:61
+#: templates/screens/integrations.php:71
+#: templates/screens/integrations.php:91
+#: templates/screens/integrations.php:101
+#: templates/screens/integrations.php:121
+msgid "Connect"
+msgstr ""
+
+#: templates/screens/integrations.php:69
+msgid "Automatically create tickets when critical vulnerabilities are detected."
+msgstr ""
+
+#: templates/screens/integrations.php:79
+msgid "Sync daily website backups and security reports to your shared cloud."
+msgstr ""
+
+#: templates/screens/integrations.php:81
+msgid "Reconnect"
+msgstr ""
+
+#: templates/screens/integrations.php:89
+msgid "Escalate high-priority security incidents to on-call engineers."
+msgstr ""
+
+#: templates/screens/integrations.php:99
+msgid "Stream your Sentinel security logs for deep observability and dashboarding."
+msgstr ""
+
+#: templates/screens/integrations.php:109
+msgid "Direct integration for high-volume log storage and backup archiving."
+msgstr ""
+
+#: templates/screens/integrations.php:111
+msgid "Manage"
+msgstr ""
+
+#: templates/screens/integrations.php:119
+msgid "Automate workflows between Sentinel and over 5,000+ other apps."
+msgstr ""
+
+#: templates/screens/integrations.php:133
+msgid "Hub"
+msgstr ""
+
+#: templates/screens/integrations.php:135
+msgid "Expand your security posture by connecting your existing workflow tools. Automate alerts, sync logs, and orchestrate threat responses from a single command center."
+msgstr ""
+
+#: templates/screens/integrations.php:141
+msgid "Active Links"
+msgstr ""
+
+#: templates/screens/integrations.php:159
+msgid "Enterprise Ready"
+msgstr ""
+
+#: templates/screens/integrations.php:162
+msgid "Custom Webhooks"
+msgstr ""
+
+#: templates/screens/integrations.php:163
+msgid "Connect any 3rd party endpoint with full payload customization and retry logic for mission-critical events."
+msgstr ""
+
+#: templates/screens/integrations.php:166
+msgid "Configure Endpoint"
+msgstr ""
+
+#: templates/screens/integrations.php:168
+msgid "View Schema"
+msgstr ""
+
+#: templates/screens/integrations.php:177
+msgid "Real-time Traffic"
+msgstr ""
+
+#: templates/screens/integrations.php:191
+msgid "\"Integrating Discord reduced our response time by 42 minutes per incident.\""
+msgstr ""
+
+#: templates/screens/integrations.php:192
+msgid "— TechOps Lead, Nova Agency"
+msgstr ""
+
+#: templates/screens/integrations.php:204
+msgid "Displaying 24 integrations"
+msgstr ""
+
+#: templates/screens/integrations.php:218
+#: templates/screens/settings.php:219
+msgid "Connected"
+msgstr ""
+
+#: templates/screens/integrations.php:223
+msgid "Auth Required"
+msgstr ""
+
+#: templates/screens/integrations.php:227
+msgid "Available"
+msgstr ""
+
+#: templates/screens/integrations.php:240
+msgid "Load More Connectors"
+msgstr ""
+
+#: templates/screens/integrations.php:244
+#, php-format
+msgid "Can't find what you need? %s"
+msgstr ""
+
+#: templates/screens/integrations.php:245
+msgid "Request an Integration"
+msgstr ""
+
+#: templates/screens/locked-feature.php:29
+msgid "Automated Patching Engine"
+msgstr ""
+
+#: templates/screens/locked-feature.php:30
+msgid "Configure Sentinel's deep-packet inspection and neural-auto-patching for mission-critical infrastructure."
+msgstr ""
+
+#: templates/screens/locked-feature.php:31
+msgid "deep-packet inspection"
+msgstr ""
+
+#: templates/screens/locked-feature.php:44
+#: templates/screens/risk-insights.php:14
+msgid "Risk Insights — PRO"
+msgstr ""
+
+#: templates/screens/locked-feature.php:45
+#: templates/screens/risk-insights.php:15
+msgid "Predictive threat modeling, risk score trends, and AI-driven remediation recommendations."
+msgstr ""
+
+#: templates/screens/locked-feature.php:46
+#: templates/screens/risk-insights.php:16
+msgid "predictive risk analytics"
+msgstr ""
+
+#: templates/screens/locked-feature.php:49
+msgid "Predictive Threat Analytics"
+msgstr ""
+
+#: templates/screens/locked-feature.php:50
+msgid "Real-time heuristic modeling and advanced threat intelligence for your network topology."
+msgstr ""
+
+#: templates/screens/locked-feature.php:51
+msgid "predictive analytics"
+msgstr ""
+
+#: templates/screens/locked-feature.php:54
+msgid "Multi-Site Fleet Control"
+msgstr ""
+
+#: templates/screens/locked-feature.php:55
+#: templates/screens/multi-site-dashboard.php:15
+msgid "Centralized management and security monitoring across all your WordPress deployments."
+msgstr ""
+
+#: templates/screens/locked-feature.php:56
+#: templates/screens/multi-site-dashboard.php:16
+msgid "fleet-wide management"
+msgstr ""
+
+#: templates/screens/locked-feature.php:59
+#: templates/screens/plan-comparison.php:120
+msgid "Team Access & Roles"
+msgstr ""
+
+#: templates/screens/locked-feature.php:60
+msgid "Role-based access control and audit trails for your security operations team."
+msgstr ""
+
+#: templates/screens/locked-feature.php:61
+msgid "team collaboration"
+msgstr ""
+
+#: templates/screens/locked-feature.php:137
+msgid "Enterprise Infrastructure Required"
+msgstr ""
+
+#. translators: %s: feature name
+#: templates/screens/locked-feature.php:142
+#, php-format
+msgid "Upgrade to unlock %s and neural-auto-patching for your active network nodes."
+msgstr ""
+
+#: templates/screens/locked-feature.php:150
+msgid "View Enterprise Plans"
+msgstr ""
+
+#: templates/screens/locked-feature.php:153
+msgid "Start 14-Day Pro Trial"
+msgstr ""
+
+#: templates/screens/locked-feature.php:160
+msgid "Zero Latency"
+msgstr ""
+
+#: templates/screens/locked-feature.php:164
+msgid "AI Core"
+msgstr ""
+
+#: templates/screens/locked-feature.php:168
+msgid "24/7 SOC"
+msgstr ""
+
+#: templates/screens/locked-feature.php:176
+msgid "Trusted by 2,400+ security teams worldwide"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:14
+msgid "Multi-Site Fleet Control — Agency"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:23
+#: templates/screens/sites.php:14
+msgid "Total Sites"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:65
+#: templates/screens/team-management.php:43
+msgid "2 hours ago"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:78
+msgid "8 hours ago"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:91
+#: templates/screens/team-management.php:56
+msgid "Just now"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:100
+msgid "CVE-2024-8122 Detected"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:101
+msgid "4 sites running vulnerable WordPress Core version. Patch required immediately."
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:107
+msgid "Pending Core Updates"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:108
+msgid "12 sites are 1 minor version behind. Auto-update scheduled for 02:00 UTC."
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:114
+msgid "Snapshot Integrity Verified"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:115
+msgid "Weekly backup cycle completed for all 124 sites successfully."
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:125
+msgid "Agency Overview"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:126
+msgid "Real-time status of 124 managed instances across 3 regions."
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:129
+#: templates/screens/sites.php:101
+msgid "Add New Site"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:133
+msgid "24H"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:134
+msgid "7D"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:135
+msgid "30D"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:161
+msgid "Fleet Health"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:162
+msgid "99.98% Average Uptime"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:178
+msgid "Assigned to"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:178
+msgid "Security Response Team Alpha"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:186
+msgid "Managed Site Inventory"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:190
+msgid "Filter sites..."
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:194
+msgid "Filter"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:203
+msgid "Site Name"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:204
+#: templates/screens/plugins.php:155
+msgid "Risk Score"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:205
+msgid "Current Status"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:257
+#, php-format
+msgid "Showing %1$s of %2$s sites"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:280
+msgid "Global Threat Distribution"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:281
+msgid "Real-time attack vectors and mitigation hotspots."
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:284
+msgid "Open Map"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:293
+msgid "Global Firewall Active"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:294
+msgid "Active mitigations in US-East, EU-West, and Asia-Pacific"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:303
+msgid "Action Items"
+msgstr ""
+
+#: templates/screens/multi-site-dashboard.php:317
+msgid "View All Alerts"
+msgstr ""
+
+#: templates/screens/onboarding.php:17
+msgid "Hardened Defense"
+msgstr ""
+
+#: templates/screens/onboarding.php:18
+msgid "Real-time threat neutralisation using the Sentinel Protocol V2.4."
+msgstr ""
+
+#: templates/screens/onboarding.php:24
+msgid "Agency-Scale Control"
+msgstr ""
+
+#: templates/screens/onboarding.php:25
+msgid "Centralised management for unlimited sites from one mission control."
+msgstr ""
+
+#: templates/screens/onboarding.php:30
+msgid "Privacy Policy"
+msgstr ""
+
+#: templates/screens/onboarding.php:31
+msgid "Security Standards"
+msgstr ""
+
+#: templates/screens/onboarding.php:32
+msgid "Documentation"
+msgstr ""
+
+#: templates/screens/onboarding.php:49
+msgid "System Ready"
+msgstr ""
+
+#: templates/screens/onboarding.php:52
+msgid "The Digital"
+msgstr ""
+
+#: templates/screens/onboarding.php:52
+msgid "Bastion"
+msgstr ""
+
+#: templates/screens/onboarding.php:52
+msgid "Awaits."
+msgstr ""
+
+#: templates/screens/onboarding.php:54
+msgid "Welcome to SecureWP Sentinel. You're seconds away from deploying elite-grade security protocols across your entire WordPress fleet."
+msgstr ""
+
+#: templates/screens/onboarding.php:78
+msgid "\"The most sophisticated WP security I've used.\""
+msgstr ""
+
+#: templates/screens/onboarding.php:79
+msgid "— Digital Ops Lead"
+msgstr ""
+
+#: templates/screens/onboarding.php:93
+msgid "SENTINEL"
+msgstr ""
+
+#: templates/screens/onboarding.php:94
+msgid "Step 01 / 03"
+msgstr ""
+
+#: templates/screens/onboarding.php:99
+#: templates/screens/onboarding.php:121
+msgid "Connect Your First Site"
+msgstr ""
+
+#: templates/screens/onboarding.php:100
+msgid "Enter your primary WordPress URL to begin the hardening process."
+msgstr ""
+
+#: templates/screens/onboarding.php:105
+msgid "Site URL"
+msgstr ""
+
+#: templates/screens/onboarding.php:110
+msgid "https://your-agency-site.com"
+msgstr ""
+
+#: templates/screens/onboarding.php:115
+msgid "Site Label (Optional)"
+msgstr ""
+
+#: templates/screens/onboarding.php:116
+msgid "e.g. Production Cluster A"
+msgstr ""
+
+#: templates/screens/onboarding.php:125
+msgid "I'll add multiple sites later"
+msgstr ""
+
+#: templates/screens/onboarding.php:136
+msgid "SECURE DATA PROTOCOL"
+msgstr ""
+
+#: templates/screens/onboarding.php:137
+msgid "Your site credentials are encrypted using AES-256 at rest. Sentinel never stores plain-text passwords."
+msgstr ""
+
+#: templates/screens/patch-confirmation.php:14
+msgid "Plugin Component"
+msgstr ""
+
+#: templates/screens/patch-confirmation.php:17
+msgid "Verified Patch"
+msgstr ""
+
+#: templates/screens/patch-confirmation.php:25
+msgid "Site Vulnerabilities"
+msgstr ""
+
+#: templates/screens/patch-confirmation.php:42
+msgid "Critical Protocol Confirmation"
+msgstr ""
+
+#: templates/screens/patch-confirmation.php:47
+msgid "Apply Security Patch?"
+msgstr ""
+
+#: templates/screens/patch-confirmation.php:48
+msgid "You are about to modify core application files. This action cannot be automatically reverted without a backup."
+msgstr ""
+
+#: templates/screens/patch-confirmation.php:70
+#: templates/screens/plugins.php:210
+msgid "Current"
+msgstr ""
+
+#: templates/screens/patch-confirmation.php:77
+msgid "Update to"
+msgstr ""
+
+#: templates/screens/patch-confirmation.php:87
+msgid "Manual Backup Recommended"
+msgstr ""
+
+#: templates/screens/patch-confirmation.php:89
+msgid "Our automated snapshots are active, but for mission-critical e-commerce databases, we recommend performing a manual export before patching high-level plugins."
+msgstr ""
+
+#: templates/screens/patch-confirmation.php:95
+msgid "Abort Mission"
+msgstr ""
+
+#: templates/screens/patch-confirmation.php:99
+msgid "Execute Patching"
+msgstr ""
+
+#: templates/screens/plan-comparison.php:17
+msgid "Subscription Infrastructure"
+msgstr ""
+
+#: templates/screens/plan-comparison.php:18
+msgid "Scale Your Security Posture"
+msgstr ""
+
+#: templates/screens/plan-comparison.php:20
+msgid "Choose the defensive tier that matches your infrastructure scale. From single-site protection to global agency governance."
+msgstr ""
+
+#: templates/screens/plan-comparison.php:30
+msgid "Free Core"
+msgstr ""
+
+#: templates/screens/plan-comparison.php:33
+#: templates/screens/plan-comparison.php:51
+#: templates/screens/plan-comparison.php:68
+msgid "/ month"
+msgstr ""
+
+#: templates/screens/plan-comparison.php:36
+msgid "Essential protection for hobbyists and individual researchers."
+msgstr ""
+
+#: templates/screens/plan-comparison.php:39
+msgid "Current Infrastructure"
+msgstr ""
+
+#: templates/screens/plan-comparison.php:46
+msgid "Most Deployed"
+msgstr ""
+
+#: templates/screens/plan-comparison.php:54
+msgid "Advanced automated remediation and expanded site capacity."
+msgstr ""
+
+#: templates/screens/plan-comparison.php:57
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: templates/screens/plan-comparison.php:71
+msgid "Complete governance for agencies managing multiple client stacks."
+msgstr ""
+
+#: templates/screens/plan-comparison.php:74
+msgid "Upgrade to Agency"
+msgstr ""
+
+#: templates/screens/plan-comparison.php:83
+msgid "Granular Capability Matrix"
+msgstr ""
+
+#: templates/screens/plan-comparison.php:89
+msgid "Feature Set"
+msgstr ""
+
+#: templates/screens/plan-comparison.php:90
+msgid "Free"
+msgstr ""
+
+#: templates/screens/plan-comparison.php:91
+msgid "Pro"
+msgstr ""
+
+#: templates/screens/plan-comparison.php:99
+msgid "Vulnerability Scanning"
+msgstr ""
+
+#: templates/screens/plan-comparison.php:106
+msgid "Auto-patching (Vulnerability remediation)"
+msgstr ""
+
+#: templates/screens/plan-comparison.php:113
+msgid "Multi-site Capacity"
+msgstr ""
+
+#: templates/screens/plan-comparison.php:127
+msgid "Predictive Threat Intelligence"
+msgstr ""
+
+#: templates/screens/plan-comparison.php:134
+msgid "Support Response Time"
+msgstr ""
+
+#: templates/screens/plan-comparison.php:154
+msgid "Locked"
+msgstr ""
+
+#: templates/screens/plan-comparison.php:178
+msgid "Enterprise Grade Security for Everyone"
+msgstr ""
+
+#: templates/screens/plan-comparison.php:180
+msgid "Need a custom deployment for large-scale infrastructure? Our engineering team builds bespoke instances for organizations with over 1,000 active nodes."
+msgstr ""
+
+#: templates/screens/plan-comparison.php:183
+msgid "Contact Enterprise Sales"
+msgstr ""
+
+#: templates/screens/plugins.php:49
+#: templates/screens/site-detail.php:217
+msgid "Plugin Inventory"
+msgstr ""
+
+#: templates/screens/plugins.php:50
+msgid "Monitor and secure your WordPress ecosystem. Automatically detect outdated components and patch critical vulnerabilities across all active instances."
+msgstr ""
+
+#: templates/screens/plugins.php:55
+msgid "Export Report"
+msgstr ""
+
+#: templates/screens/plugins.php:59
+msgid "Flash Patch All"
+msgstr ""
+
+#: templates/screens/plugins.php:67
+msgid "Total Plugins"
+msgstr ""
+
+#: templates/screens/plugins.php:71
+#, php-format
+msgid "%d active"
+msgstr ""
+
+#: templates/screens/plugins.php:79
+msgid "Requires immediate action"
+msgstr ""
+
+#: templates/screens/plugins.php:79
+msgid "No known vulnerabilities"
+msgstr ""
+
+#: templates/screens/plugins.php:83
+msgid "Outdated"
+msgstr ""
+
+#: templates/screens/plugins.php:87
+msgid "Updates available"
+msgstr ""
+
+#: templates/screens/plugins.php:87
+msgid "All up to date"
+msgstr ""
+
+#: templates/screens/plugins.php:91
+msgid "Clean Scan"
+msgstr ""
+
+#: templates/screens/plugins.php:95
+msgid "Protocol health optimal"
+msgstr ""
+
+#: templates/screens/plugins.php:105
+msgid "Risk Level"
+msgstr ""
+
+#: templates/screens/plugins.php:108
+msgid "All Risk Levels"
+msgstr ""
+
+#: templates/screens/plugins.php:110
+msgid "High Risk"
+msgstr ""
+
+#: templates/screens/plugins.php:111
+msgid "Medium/Low"
+msgstr ""
+
+#: templates/screens/plugins.php:118
+msgid "Outdated Only"
+msgstr ""
+
+#: templates/screens/plugins.php:127
+msgid "All"
+msgstr ""
+
+#: templates/screens/plugins.php:128
+#: templates/screens/plugins.php:228
+#: templates/screens/settings.php:101
+#: templates/screens/settings.php:105
+#: templates/screens/team-management.php:195
+#: templates/screens/upgrade-success.php:46
+msgid "Active"
+msgstr ""
+
+#: templates/screens/plugins.php:129
+#: templates/screens/plugins.php:182
+#: templates/screens/plugins.php:231
+msgid "Inactive"
+msgstr ""
+
+#. translators: %d: total plugins
+#: templates/screens/plugins.php:137
+#, php-format
+msgid "Showing all %d plugins"
+msgstr ""
+
+#: templates/screens/plugins.php:153
+msgid "Plugin Name"
+msgstr ""
+
+#: templates/screens/plugins.php:154
+msgid "Version"
+msgstr ""
+
+#: templates/screens/plugins.php:157
+msgid "Last Updated"
+msgstr ""
+
+#: templates/screens/plugins.php:185
+#: templates/screens/plugins.php:221
+msgid "Clean"
+msgstr ""
+
+#: templates/screens/plugins.php:206
+#, php-format
+msgid "Update to %s"
+msgstr ""
+
+#: templates/screens/plugins.php:219
+msgid "Unscanned"
+msgstr ""
+
+#: templates/screens/plugins.php:241
+msgid "PATCH NOW"
+msgstr ""
+
+#: templates/screens/plugins.php:243
+msgid "UPDATE"
+msgstr ""
+
+#: templates/screens/plugins.php:245
+msgid "View Details"
+msgstr ""
+
+#: templates/screens/plugins.php:260
+msgid "Rows per page:"
+msgstr ""
+
+#: templates/screens/plugins.php:268
+msgid "total"
+msgstr ""
+
+#: templates/screens/plugins.php:285
+msgid "One-Click Optimization"
+msgstr ""
+
+#: templates/screens/plugins.php:286
+msgid "Our algorithms detected 14 plugins with redundant tracking scripts that are slowing down your WordPress core by 2.4s."
+msgstr ""
+
+#: templates/screens/plugins.php:287
+msgid "Run Optimization Engine"
+msgstr ""
+
+#: templates/screens/plugins.php:292
+msgid "Latency"
+msgstr ""
+
+#: templates/screens/plugins.php:303
+msgid "Zero-Day Alert"
+msgstr ""
+
+#: templates/screens/plugins.php:304
+msgid "A vulnerability in 'File Manager' v7.2 is being actively exploited. Sentinel suggests disabling this plugin immediately."
+msgstr ""
+
+#: templates/screens/plugins.php:305
+msgid "Kill Plugin Process"
+msgstr ""
+
+#: templates/screens/reports.php:19
+msgid "Compliance & Performance Reports"
+msgstr ""
+
+#: templates/screens/reports.php:20
+msgid "Generate deep-dive analytics and compliance documentation for your digital infrastructure. Data is audited and cryptographic signatures are applied to all exports."
+msgstr ""
+
+#: templates/screens/reports.php:23
+msgid "View Archives"
+msgstr ""
+
+#: templates/screens/reports.php:24
+msgid "Scheduled Tasks"
+msgstr ""
+
+#: templates/screens/reports.php:39
+msgid "Generate New Report"
+msgstr ""
+
+#: templates/screens/reports.php:47
+msgid "Target Infrastructure"
+msgstr ""
+
+#: templates/screens/reports.php:49
+msgid "Global Network Cluster (All Sites)"
+msgstr ""
+
+#: templates/screens/reports.php:50
+msgid "Staging & Development Nodes"
+msgstr ""
+
+#: templates/screens/reports.php:51
+msgid "Production API Gateway"
+msgstr ""
+
+#: templates/screens/reports.php:52
+msgid "Internal Legacy Database"
+msgstr ""
+
+#: templates/screens/reports.php:58
+msgid "Temporal Window"
+msgstr ""
+
+#: templates/screens/reports.php:73
+msgid "Metric Aggregation"
+msgstr ""
+
+#: templates/screens/reports.php:79
+msgid "Vulnerabilities Found"
+msgstr ""
+
+#: templates/screens/reports.php:87
+msgid "Patches Applied"
+msgstr ""
+
+#: templates/screens/reports.php:95
+msgid "System Uptime %"
+msgstr ""
+
+#: templates/screens/reports.php:103
+msgid "Network Latency Logs"
+msgstr ""
+
+#: templates/screens/reports.php:115
+msgid "Compile Digital Report"
+msgstr ""
+
+#: templates/screens/reports.php:117
+msgid "Estimated build time: 14 seconds"
+msgstr ""
+
+#: templates/screens/reports.php:132
+msgid "Recent Output History"
+msgstr ""
+
+#: templates/screens/reports.php:134
+msgid "Delete Selected"
+msgstr ""
+
+#: templates/screens/reports.php:141
+msgid "Report Identity"
+msgstr ""
+
+#: templates/screens/reports.php:142
+msgid "Generated"
+msgstr ""
+
+#: templates/screens/reports.php:157
+msgid "Infrastructure: All Sites"
+msgstr ""
+
+#: templates/screens/reports.php:162
+msgid "Dec 01, 2023"
+msgstr ""
+
+#: templates/screens/reports.php:188
+msgid "Internal Nodes Only"
+msgstr ""
+
+#: templates/screens/reports.php:193
+msgid "Nov 28, 2023"
+msgstr ""
+
+#: templates/screens/reports.php:219
+msgid "Infrastructure: Production"
+msgstr ""
+
+#: templates/screens/reports.php:224
+msgid "Nov 15, 2023"
+msgstr ""
+
+#: templates/screens/reports.php:250
+msgid "Infrastructure: Staging"
+msgstr ""
+
+#: templates/screens/reports.php:255
+msgid "Nov 10, 2023"
+msgstr ""
+
+#: templates/screens/reports.php:277
+msgid "Showing 4 of 128 archived reports"
+msgstr ""
+
+#: templates/screens/reports.php:296
+msgid "Report Storage Use"
+msgstr ""
+
+#: templates/screens/reports.php:299
+msgid "vs last mo"
+msgstr ""
+
+#: templates/screens/reports.php:308
+msgid "Auto-Reports Active"
+msgstr ""
+
+#: templates/screens/reports.php:311
+#: templates/screens/sites.php:21
+#: templates/screens/sites.php:47
+#: templates/screens/sites.php:55
+#: templates/screens/sites.php:79
+msgid "Healthy"
+msgstr ""
+
+#: templates/screens/risk-insights.php:23
+msgid "Hardened Sites"
+msgstr ""
+
+#: templates/screens/risk-insights.php:35
+msgid "Last Protocol Run"
+msgstr ""
+
+#: templates/screens/risk-insights.php:44
+msgid "SQL Injection"
+msgstr ""
+
+#: templates/screens/risk-insights.php:45
+msgid "Low Risk"
+msgstr ""
+
+#: templates/screens/risk-insights.php:51
+msgid "Cross-Site Scripting (XSS)"
+msgstr ""
+
+#: templates/screens/risk-insights.php:52
+msgid "Medium Risk"
+msgstr ""
+
+#: templates/screens/risk-insights.php:58
+msgid "Code Execution"
+msgstr ""
+
+#: templates/screens/risk-insights.php:65
+msgid "Authentication Bypass"
+msgstr ""
+
+#: templates/screens/risk-insights.php:66
+msgid "Elevated"
+msgstr ""
+
+#: templates/screens/risk-insights.php:78
+msgid "Enforce 2FA Protocol"
+msgstr ""
+
+#: templates/screens/risk-insights.php:79
+msgid "8 sites currently allow admin login without multi-factor authentication. Enforce now to reduce risk by 22%."
+msgstr ""
+
+#: templates/screens/risk-insights.php:85
+msgid "Restrict File Editing"
+msgstr ""
+
+#: templates/screens/risk-insights.php:86
+msgid "Disable 'DISALLOW_FILE_EDIT' via wp-config for all production environments to prevent code injection."
+msgstr ""
+
+#: templates/screens/risk-insights.php:92
+msgid "Update PHP Versions"
+msgstr ""
+
+#: templates/screens/risk-insights.php:93
+msgid "3 legacy nodes are running PHP 7.4. Migration to 8.2 is recommended to patch known core engine vulnerabilities."
+msgstr ""
+
+#: templates/screens/risk-insights.php:107
+msgid "Security Posture Analysis"
+msgstr ""
+
+#: templates/screens/risk-insights.php:109
+msgid "Real-time vector analysis across your active WordPress fleet. Insights are prioritized by exploitability and impact potential."
+msgstr ""
+
+#: templates/screens/risk-insights.php:113
+msgid "Global Risk Score"
+msgstr ""
+
+#: templates/screens/risk-insights.php:129
+msgid "Critical Exposure Detected"
+msgstr ""
+
+#: templates/screens/risk-insights.php:136
+#, php-format
+msgid "Detected on %s"
+msgstr ""
+
+#: templates/screens/risk-insights.php:137
+msgid "12 Enterprise Sites"
+msgstr ""
+
+#: templates/screens/risk-insights.php:144
+msgid "Vulnerability"
+msgstr ""
+
+#: templates/screens/risk-insights.php:145
+msgid "Remote Code Execution"
+msgstr ""
+
+#: templates/screens/risk-insights.php:148
+msgid "CVSS Score"
+msgstr ""
+
+#: templates/screens/risk-insights.php:152
+msgid "Patch All Instances"
+msgstr ""
+
+#: templates/screens/risk-insights.php:162
+msgid "Exploitability"
+msgstr ""
+
+#: templates/screens/risk-insights.php:182
+msgid "Risk by Vector"
+msgstr ""
+
+#: templates/screens/risk-insights.php:202
+msgid "Hardening Roadmap"
+msgstr ""
+
+#: templates/screens/risk-insights.php:223
+msgid "Attack Surface Evolution"
+msgstr ""
+
+#: templates/screens/risk-insights.php:224
+msgid "Last 30 Days: Global Probing & Attempted Exploits"
+msgstr ""
+
+#: templates/screens/risk-insights.php:227
+msgid "Threats"
+msgstr ""
+
+#: templates/screens/risk-insights.php:239
+msgid "NOW"
+msgstr ""
+
+#: templates/screens/scan-progress.php:15
+msgid "Scanning 142 Plugins..."
+msgstr ""
+
+#: templates/screens/scan-progress.php:21
+msgid "Files Scanned"
+msgstr ""
+
+#: templates/screens/scan-progress.php:26
+msgid "Threats Found"
+msgstr ""
+
+#: templates/screens/scan-progress.php:31
+msgid "Time Elapsed"
+msgstr ""
+
+#: templates/screens/scan-progress.php:38
+msgid "Initializing Sentinel Engine V2.4.0..."
+msgstr ""
+
+#: templates/screens/scan-progress.php:39
+msgid "Established connection to threat database."
+msgstr ""
+
+#: templates/screens/scan-progress.php:40
+msgid "Checking WordPress Core integrity..."
+msgstr ""
+
+#: templates/screens/scan-progress.php:41
+msgid "WP Core (v6.4.2) hash matched official repository."
+msgstr ""
+
+#: templates/screens/scan-progress.php:42
+msgid "Beginning deep scan of /wp-content/plugins/..."
+msgstr ""
+
+#: templates/screens/scan-progress.php:50
+msgid "... awaiting next file batch ..."
+msgstr ""
+
+#: templates/screens/scan-progress.php:51
+msgid "... analyzing headers for malicious strings ..."
+msgstr ""
+
+#: templates/screens/scan-progress.php:52
+msgid "... verifying file permissions ..."
+msgstr ""
+
+#: templates/screens/scan-progress.php:53
+msgid "... checking for unauthorized file modifications ..."
+msgstr ""
+
+#: templates/screens/scan-progress.php:54
+msgid "... auditing user activity logs ..."
+msgstr ""
+
+#: templates/screens/scan-progress.php:55
+msgid "... scanning database tables ..."
+msgstr ""
+
+#: templates/screens/scan-progress.php:66
+msgid "Active Protocol Scan"
+msgstr ""
+
+#: templates/screens/scan-progress.php:67
+#, php-format
+msgid "Target: %s"
+msgstr ""
+
+#: templates/screens/scan-progress.php:74
+msgid "Live Engine"
+msgstr ""
+
+#: templates/screens/scan-progress.php:91
+msgid "Efficiency"
+msgstr ""
+
+#: templates/screens/scan-progress.php:100
+#, php-format
+msgid "Checking: %s"
+msgstr ""
+
+#: templates/screens/scan-progress.php:129
+msgid "Real-time Security Stream"
+msgstr ""
+
+#: templates/screens/scan-progress.php:153
+msgid "Pause Scan"
+msgstr ""
+
+#: templates/screens/scan-progress.php:156
+msgid "Abort Protocol"
+msgstr ""
+
+#: templates/screens/scan-progress.php:165
+msgid "Resource Advisory"
+msgstr ""
+
+#: templates/screens/scan-progress.php:166
+msgid "Deep file analysis is consuming 12% additional CPU. Server response times may fluctuate during the active phase."
+msgstr ""
+
+#: templates/screens/settings.php:43
+msgid "Protocol Settings"
+msgstr ""
+
+#: templates/screens/settings.php:44
+msgid "Configure your digital bastion's operational parameters and defensive alerts."
+msgstr ""
+
+#: templates/screens/settings.php:53
+msgid "General"
+msgstr ""
+
+#: templates/screens/settings.php:57
+msgid "Notifications"
+msgstr ""
+
+#: templates/screens/settings.php:61
+msgid "API Keys"
+msgstr ""
+
+#: templates/screens/settings.php:65
+msgid "Scan Frequency"
+msgstr ""
+
+#: templates/screens/settings.php:77
+msgid "Alert Delivery Channels"
+msgstr ""
+
+#: templates/screens/settings.php:88
+msgid "Email Gateway"
+msgstr ""
+
+#: templates/screens/settings.php:89
+msgid "Primary reporting channel"
+msgstr ""
+
+#: templates/screens/settings.php:100
+msgid "Critical Breaches"
+msgstr ""
+
+#: templates/screens/settings.php:104
+msgid "Weekly Diagnostics"
+msgstr ""
+
+#: templates/screens/settings.php:118
+msgid "Webhook Endpoint"
+msgstr ""
+
+#: templates/screens/settings.php:119
+msgid "Real-time JSON streams"
+msgstr ""
+
+#: templates/screens/settings.php:129
+msgid "Target URL"
+msgstr ""
+
+#: templates/screens/settings.php:144
+msgid "Severity Matrix Mapping"
+msgstr ""
+
+#: templates/screens/settings.php:149
+msgid "Event Severity"
+msgstr ""
+
+#: templates/screens/settings.php:151
+msgid "Email"
+msgstr ""
+
+#: templates/screens/settings.php:152
+msgid "Webhook"
+msgstr ""
+
+#: templates/screens/settings.php:161
+msgid "Emergency (Lvl 0)"
+msgstr ""
+
+#: templates/screens/settings.php:173
+msgid "Critical Threat (Lvl 1)"
+msgstr ""
+
+#: templates/screens/settings.php:185
+msgid "Warning (Lvl 2)"
+msgstr ""
+
+#: templates/screens/settings.php:197
+msgid "Status Update (Lvl 3)"
+msgstr ""
+
+#: templates/screens/settings.php:215
+msgid "WPScan API Key"
+msgstr ""
+
+#: templates/screens/settings.php:216
+msgid "Required for vulnerability scanning. Get a free key at wpscan.com."
+msgstr ""
+
+#: templates/screens/settings.php:221
+msgid "Not configured"
+msgstr ""
+
+#: templates/screens/settings.php:226
+msgid "API Token"
+msgstr ""
+
+#: templates/screens/settings.php:228
+msgid "Paste your WPScan API token here..."
+msgstr ""
+
+#: templates/screens/settings.php:229
+msgid "Toggle visibility"
+msgstr ""
+
+#: templates/screens/settings.php:233
+msgid "Free tier: 25 API calls / day. Results are cached for 24 hours."
+msgstr ""
+
+#: templates/screens/settings.php:241
+msgid "Discard Changes"
+msgstr ""
+
+#: templates/screens/settings.php:244
+msgid "Save Configuration"
+msgstr ""
+
+#: templates/screens/site-detail.php:14
+msgid "Site Detail View — Agency"
+msgstr ""
+
+#: templates/screens/site-detail.php:15
+msgid "Per-site deep dive with health score, vulnerability list, patch history, and real-time traffic intelligence."
+msgstr ""
+
+#: templates/screens/site-detail.php:16
+msgid "site intelligence"
+msgstr ""
+
+#: templates/screens/site-detail.php:22
+msgid "Primary eCommerce portal for Quantum Nexus. Operating on WP 6.4.3, hosted on AWS-US-East-1."
+msgstr ""
+
+#: templates/screens/site-detail.php:27
+msgid "Critical Vulnerabilities"
+msgstr ""
+
+#: templates/screens/site-detail.php:33
+msgid "Medium Risks"
+msgstr ""
+
+#: templates/screens/site-detail.php:39
+msgid "Patched Issues"
+msgstr ""
+
+#: templates/screens/site-detail.php:52
+#: templates/screens/site-detail.php:75
+msgid "Licensed"
+msgstr ""
+
+#: templates/screens/site-detail.php:90
+msgid "Brute Force Blocked"
+msgstr ""
+
+#: templates/screens/site-detail.php:92
+msgid "12 MIN AGO"
+msgstr ""
+
+#: templates/screens/site-detail.php:93
+msgid "IP 192.168.1.45 blocked after 10 failed login attempts to /wp-admin"
+msgstr ""
+
+#: templates/screens/site-detail.php:100
+msgid "Malware Scan Complete"
+msgstr ""
+
+#: templates/screens/site-detail.php:102
+msgid "2 HOURS AGO"
+msgstr ""
+
+#: templates/screens/site-detail.php:103
+msgid "Scheduled full scan completed. 4,281 files scanned. No threats found."
+msgstr ""
+
+#: templates/screens/site-detail.php:110
+msgid "File Modified"
+msgstr ""
+
+#: templates/screens/site-detail.php:112
+msgid "4 HOURS AGO"
+msgstr ""
+
+#: templates/screens/site-detail.php:113
+msgid ".htaccess file was modified by system user: 'root'"
+msgstr ""
+
+#: templates/screens/site-detail.php:124
+msgid "Fleet"
+msgstr ""
+
+#: templates/screens/site-detail.php:132
+msgid "PROTECTED"
+msgstr ""
+
+#: templates/screens/site-detail.php:139
+msgid "Visit Site"
+msgstr ""
+
+#: templates/screens/site-detail.php:143
+msgid "Force Security Scan"
+msgstr ""
+
+#: templates/screens/site-detail.php:161
+msgid "HEALTH"
+msgstr ""
+
+#: templates/screens/site-detail.php:165
+msgid "Optimal Status"
+msgstr ""
+
+#: templates/screens/site-detail.php:166
+msgid "Site is performing within safe parameters"
+msgstr ""
+
+#: templates/screens/site-detail.php:188
+msgid "View Full Report"
+msgstr ""
+
+#: templates/screens/site-detail.php:195
+msgid "Security Traffic (24h)"
+msgstr ""
+
+#: templates/screens/site-detail.php:204
+msgid "Total Requests: 1.2M"
+msgstr ""
+
+#: templates/screens/site-detail.php:205
+msgid "Blocked: 42.1K"
+msgstr ""
+
+#: templates/screens/site-detail.php:218
+msgid "32 Plugins Active • 4 Update(s) Pending"
+msgstr ""
+
+#: templates/screens/site-detail.php:220
+msgid "Update All"
+msgstr ""
+
+#: templates/screens/site-detail.php:232
+#, php-format
+msgid "Update Required (%s Available)"
+msgstr ""
+
+#: templates/screens/site-detail.php:240
+msgid "Update Now"
+msgstr ""
+
+#: templates/screens/site-detail.php:242
+msgid "UP TO DATE"
+msgstr ""
+
+#: templates/screens/site-detail.php:254
+msgid "Recent Events"
+msgstr ""
+
+#: templates/screens/site-detail.php:255
+msgid "View All Logs"
+msgstr ""
+
+#: templates/screens/site-detail.php:278
+msgid "Generate Compliance Audit"
+msgstr ""
+
+#: templates/screens/sites.php:28
+#: templates/screens/sites.php:63
+#: templates/screens/vulnerabilities.php:237
+msgid "At Risk"
+msgstr ""
+
+#: templates/screens/sites.php:50
+msgid "2m ago"
+msgstr ""
+
+#: templates/screens/sites.php:58
+msgid "15m ago"
+msgstr ""
+
+#: templates/screens/sites.php:66
+msgid "1h ago"
+msgstr ""
+
+#: templates/screens/sites.php:74
+msgid "3h ago"
+msgstr ""
+
+#: templates/screens/sites.php:82
+msgid "30m ago"
+msgstr ""
+
+#: templates/screens/sites.php:96
+msgid "Sites Overview"
+msgstr ""
+
+#: templates/screens/sites.php:97
+msgid "Monitor and manage all connected WordPress installations."
+msgstr ""
+
+#: templates/screens/sites.php:123
+msgid "Connected Sites"
+msgstr ""
+
+#: templates/screens/sites.php:127
+msgid "Search sites..."
+msgstr ""
+
+#: templates/screens/sites.php:129
+msgid "Fleet View"
+msgstr ""
+
+#: templates/screens/sites.php:136
+msgid "Site"
+msgstr ""
+
+#: templates/screens/sites.php:138
+msgid "Score"
+msgstr ""
+
+#: templates/screens/sites.php:166
+msgid "Details"
+msgstr ""
+
+#: templates/screens/team-management.php:14
+msgid "Team Management — Agency"
+msgstr ""
+
+#: templates/screens/team-management.php:15
+msgid "Control access protocols, roles, and permissions for your security team across all managed installations."
+msgstr ""
+
+#: templates/screens/team-management.php:16
+msgid "team access control"
+msgstr ""
+
+#: templates/screens/team-management.php:23
+msgid "Total Seats"
+msgstr ""
+
+#: templates/screens/team-management.php:29
+msgid "Active Admins"
+msgstr ""
+
+#: templates/screens/team-management.php:35
+msgid "Pending Invitations"
+msgstr ""
+
+#: templates/screens/team-management.php:41
+msgid "Last Audit"
+msgstr ""
+
+#: templates/screens/team-management.php:53
+#: templates/screens/team-management.php:75
+msgid "Admin"
+msgstr ""
+
+#: templates/screens/team-management.php:64
+#: templates/screens/team-management.php:86
+msgid "Viewer"
+msgstr ""
+
+#: templates/screens/team-management.php:67
+msgid "45 mins ago"
+msgstr ""
+
+#: templates/screens/team-management.php:89
+msgid "2 days ago"
+msgstr ""
+
+#: templates/screens/team-management.php:97
+msgid "Administrative (Admin)"
+msgstr ""
+
+#: templates/screens/team-management.php:100
+msgid "Full access to site security settings, team management, billing, and global configuration overrides. Recommended for security leads only."
+msgstr ""
+
+#: templates/screens/team-management.php:103
+msgid "Observation (Viewer)"
+msgstr ""
+
+#: templates/screens/team-management.php:106
+msgid "Read-only access to threat logs, analytics, and backup history. Cannot initiate scans or modify firewall rules."
+msgstr ""
+
+#: templates/screens/team-management.php:116
+msgid "Team Management"
+msgstr ""
+
+#: templates/screens/team-management.php:117
+msgid "Control access protocols and administrative privileges for your agency's sentinel nodes."
+msgstr ""
+
+#: templates/screens/team-management.php:121
+msgid "Invite New User"
+msgstr ""
+
+#: templates/screens/team-management.php:149
+msgid "Search operators..."
+msgstr ""
+
+#: templates/screens/team-management.php:161
+msgid "Name & Identity"
+msgstr ""
+
+#: templates/screens/team-management.php:162
+msgid "Access Role"
+msgstr ""
+
+#: templates/screens/team-management.php:164
+msgid "Last Active"
+msgstr ""
+
+#: templates/screens/team-management.php:200
+msgid "Invited"
+msgstr ""
+
+#: templates/screens/team-management.php:205
+msgid "Offline"
+msgstr ""
+
+#: templates/screens/team-management.php:212
+msgid "Resend"
+msgstr ""
+
+#: templates/screens/team-management.php:228
+#, php-format
+msgid "Showing %1$s of %2$s team members"
+msgstr ""
+
+#: templates/screens/team-management.php:249
+msgid "Permission Tier Protocol"
+msgstr ""
+
+#: templates/screens/team-management.php:269
+msgid "Security Tip"
+msgstr ""
+
+#: templates/screens/team-management.php:270
+msgid "Audit Frequency"
+msgstr ""
+
+#: templates/screens/team-management.php:271
+msgid "We recommend a monthly audit of administrative seats to ensure the principle of least privilege is maintained across your agency's client portfolio."
+msgstr ""
+
+#: templates/screens/team-management.php:273
+msgid "Run Security Audit"
+msgstr ""
+
+#: templates/screens/upgrade-modal.php:15
+msgid "Autonomous Neural Patching"
+msgstr ""
+
+#: templates/screens/upgrade-modal.php:16
+msgid "Self-healing vulnerability repair powered by real-time threat intelligence feeds."
+msgstr ""
+
+#: templates/screens/upgrade-modal.php:20
+msgid "Zero-Day Deep Scanning"
+msgstr ""
+
+#: templates/screens/upgrade-modal.php:21
+msgid "Heuristic analysis detecting patterns of unknown exploits before they strike."
+msgstr ""
+
+#: templates/screens/upgrade-modal.php:25
+msgid "Incident Response Priority"
+msgstr ""
+
+#: templates/screens/upgrade-modal.php:26
+msgid "Direct line to elite security engineers with 15-minute SLA guarantee."
+msgstr ""
+
+#: templates/screens/upgrade-modal.php:48
+msgid "Elite Security Tier"
+msgstr ""
+
+#: templates/screens/upgrade-modal.php:50
+msgid "Ascend to Absolute Protection"
+msgstr ""
+
+#: templates/screens/upgrade-modal.php:51
+msgid "Unlock the full defensive potential of Sentinel Protocol and safeguard your digital infrastructure."
+msgstr ""
+
+#: templates/screens/upgrade-modal.php:59
+msgid "Join 50k+ secured sites"
+msgstr ""
+
+#: templates/screens/upgrade-modal.php:62
+msgid "Premium Security Benefits"
+msgstr ""
+
+#: templates/screens/upgrade-modal.php:82
+msgid "Upgrade Now"
+msgstr ""
+
+#: templates/screens/upgrade-modal.php:85
+msgid "7-Day Free Trial • Cancel Anytime • Secure Checkout"
+msgstr ""
+
+#: templates/screens/upgrade-success.php:32
+msgid "Upgrade Success"
+msgstr ""
+
+#: templates/screens/upgrade-success.php:35
+msgid "Your infrastructure is now fortified with Sentinel Protocol's elite security tier. You have taken a decisive step in securing the digital frontier."
+msgstr ""
+
+#: templates/screens/upgrade-success.php:48
+msgid "Auto-Patch Active"
+msgstr ""
+
+#: templates/screens/upgrade-success.php:50
+msgid "Zero-day vulnerabilities are now automatically remediated across your entire fleet without manual intervention."
+msgstr ""
+
+#: templates/screens/upgrade-success.php:58
+msgid "Unlocked"
+msgstr ""
+
+#: templates/screens/upgrade-success.php:60
+msgid "Advanced Insights"
+msgstr ""
+
+#: templates/screens/upgrade-success.php:62
+msgid "Deep-packet inspection metrics and predictive threat modeling are now feeding your dashboard in real-time."
+msgstr ""
+
+#: templates/screens/upgrade-success.php:72
+msgid "Multi-Site Shield"
+msgstr ""
+
+#: templates/screens/upgrade-success.php:74
+msgid "Layer 7 DDoS protection is now deployed at every edge node in your global network architecture."
+msgstr ""
+
+#: templates/screens/upgrade-success.php:83
+msgid "Run Fleet-Wide Scan"
+msgstr ""
+
+#: templates/screens/upgrade-success.php:86
+msgid "Go to Dashboard"
+msgstr ""
+
+#: templates/screens/upgrade-success.php:97
+msgid "Lead Architect"
+msgstr ""
+
+#: templates/screens/upgrade-success.php:98
+msgid "System integrity verified by Sentinel Core."
+msgstr ""
+
+#: templates/screens/upgrade-success.php:103
+msgid "Security Clearance"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:28
+msgid "No CVEs Detected"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:48
+#, php-format
+msgid "Detected %s"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:50
+msgid "All Clear"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:51
+#, php-format
+msgid "Last scan: %s"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:62
+msgid "No known vulnerabilities detected in your installed plugins. Run a scan to check."
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:68
+msgid "Affected Versions"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:82
+msgid "Your current installation is"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:85
+msgid "No affected versions detected."
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:105
+msgid "Threat Description"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:115
+#, php-format
+msgid "CVSS: %s"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:118
+#, php-format
+msgid "Fixed in: %s"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:127
+msgid "No Threats Detected"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:128
+msgid "No known vulnerabilities were found affecting your installed plugins. Run a scan to check for new threats."
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:139
+msgid "Potential Impact"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:144
+msgid "Data Exfiltration"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:145
+msgid "Sensitive user data and credentials exposed."
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:151
+msgid "Privilege Escalation"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:152
+msgid "Unauthorized admin account creation."
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:159
+msgid "Attack Vector"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:162
+msgid "Complexity"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:163
+msgid "Low"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:166
+msgid "Authentication"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:167
+msgid "None"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:170
+msgid "Confidentiality"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:180
+msgid "Recent Suspicious Activity"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:195
+msgid "Remediation Steps"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:200
+msgid "Auto-Patch Now"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:205
+msgid "Update Plugin"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:211
+msgid "Disable Plugin (Emergency)"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:220
+msgid "Applying the auto-patch will modify plugin files in-place. A backup is highly recommended before proceeding."
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:227
+msgid "Affected Sites"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:235
+msgid "production-main-01"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:245
+msgid "staging-env-beta"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:255
+msgid "External Links"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:258
+msgid "NIST NVD Details"
+msgstr ""
+
+#: templates/screens/vulnerabilities.php:262
+msgid "Exploit-DB Proof of Concept"
+msgstr ""

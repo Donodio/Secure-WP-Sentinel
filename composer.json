@@ -1,0 +1,10 @@
+{
+    "name": "securewp/sentinel",
+    "description": "SecureWP Sentinel - Plugin security scanner, vulnerability monitor & auto-patcher",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "minimum-stability": "stable",
+    "require": {
+        "php": ">=7.4"
+    }
+}

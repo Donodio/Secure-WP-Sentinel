@@ -1,0 +1,224 @@
+/**
+ * SecureWP Sentinel — Full-screen shell overrides.
+ *
+ * Hides the native WordPress admin chrome (sidebar, admin bar, footer)
+ * when on the Sentinel plugin page, giving us a full-viewport canvas.
+ */
+
+/* ─── Hide WP Admin Chrome ─────────────────────────────────────────────── */
+.securewp-sentinel-fullscreen #adminmenuwrap,
+.securewp-sentinel-fullscreen #adminmenuback,
+.securewp-sentinel-fullscreen #adminmenumain,
+.securewp-sentinel-fullscreen #wpadminbar,
+.securewp-sentinel-fullscreen #wpfooter {
+	display: none !important;
+}
+
+/* Hide WordPress admin notices/notifications on Sentinel pages */
+.securewp-sentinel-fullscreen .notice,
+.securewp-sentinel-fullscreen .updated,
+.securewp-sentinel-fullscreen .update-nag,
+.securewp-sentinel-fullscreen .error,
+.securewp-sentinel-fullscreen .wrap > .notice,
+.toplevel_page_securewp-sentinel .notice,
+.toplevel_page_securewp-sentinel .updated,
+.toplevel_page_securewp-sentinel .update-nag,
+.toplevel_page_securewp-sentinel .error,
+#securewp-sentinel-app ~ .notice,
+#securewp-sentinel-app ~ .updated,
+#securewp-sentinel-app ~ .error,
+#wpbody-content > .notice,
+#wpbody-content > .updated,
+#wpbody-content > .error,
+#wpwrap > .notice,
+.wrap > .notice,
+.wrap > .updated,
+.wrap > .error {
+	display: none !important;
+}
+
+/* Hide any white bars or empty divs that might appear */
+.securewp-sentinel-fullscreen .wrap,
+.toplevel_page_securewp-sentinel #wpcontent .wrap {
+	background: transparent !important;
+	padding: 0 !important;
+	margin: 0 !important;
+}
+
+/* Force dark background on all Sentinel page elements to prevent white bars */
+.toplevel_page_securewp-sentinel #wpbody-content,
+.toplevel_page_securewp-sentinel #wpbody,
+.toplevel_page_securewp-sentinel #wpcontent {
+	background-color: #0b1326 !important;
+}
+
+/* Hide any stray elements that might show as white bars */
+.toplevel_page_securewp-sentinel #wpbody-content > *:not(#securewp-sentinel-app):not(.swp-header):not(script):not(style),
+.toplevel_page_securewp-sentinel .wrap:before,
+.toplevel_page_securewp-sentinel .wrap:after {
+	display: none !important;
+}
+
+.securewp-sentinel-fullscreen #wpcontent,
+.securewp-sentinel-fullscreen #wpbody,
+.securewp-sentinel-fullscreen #wpbody-content {
+	margin-left: 0 !important;
+	padding-left: 0 !important;
+}
+
+.securewp-sentinel-fullscreen #wpcontent {
+	padding-top: 0 !important;
+}
+
+.securewp-sentinel-fullscreen #wpbody-content {
+	padding-bottom: 0 !important;
+	float: none !important;
+}
+
+.securewp-sentinel-fullscreen .wrap {
+	margin: 0 !important;
+}
+
+/* Remove the 32px top margin WP adds for the admin bar. */
+.securewp-sentinel-fullscreen {
+	margin-top: 0 !important;
+	padding-top: 0 !important;
+}
+
+/* Override WP's #wpcontent min-height so our bg fills the viewport. */
+.securewp-sentinel-fullscreen #wpcontent {
+	min-height: 100vh;
+}
+
+/* The html.wp-toolbar padding is scoped via JS adding a class to <html>. */
+html.securewp-sentinel-html {
+	padding-top: 0 !important;
+	margin-top: 0 !important;
+}
+
+/* ─── Custom Scrollbar ──────────────────────────────────────────────────── */
+#securewp-sentinel-app ::-webkit-scrollbar {
+	width: 6px;
+}
+
+#securewp-sentinel-app ::-webkit-scrollbar-track {
+	background: #0b1326;
+}
+
+#securewp-sentinel-app ::-webkit-scrollbar-thumb {
+	background: #2d3449;
+	border-radius: 10px;
+}
+
+/* ─── Material Symbols Config ───────────────────────────────────────────── */
+#securewp-sentinel-app .material-symbols-outlined {
+	font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* ─── Glass Effect Utility ──────────────────────────────────────────────── */
+#securewp-sentinel-app .glass-effect {
+	backdrop-filter: blur(12px);
+	-webkit-backdrop-filter: blur(12px);
+}
+
+/* ─── Glass Panel Utility ───────────────────────────────────────────────── */
+#securewp-sentinel-app .glass-panel {
+	background: rgba(45, 52, 73, 0.4);
+	backdrop-filter: blur(16px);
+	-webkit-backdrop-filter: blur(16px);
+}
+
+/* ─── Steel Gradient Utility ────────────────────────────────────────────── */
+#securewp-sentinel-app .steel-gradient {
+	background: linear-gradient(135deg, #bcc7de 0%, #0c1829 100%);
+}
+
+/* ─── Animation: pulse ──────────────────────────────────────────────────── */
+@keyframes swp-pulse {
+	0%, 100% { opacity: 1; }
+	50% { opacity: 0.5; }
+}
+
+#securewp-sentinel-app .animate-pulse {
+	animation: swp-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* ─── Line Clamp Utility ────────────────────────────────────────────────── */
+#securewp-sentinel-app .line-clamp-1 {
+	overflow: hidden;
+	display: -webkit-box;
+	-webkit-line-clamp: 1;
+	-webkit-box-orient: vertical;
+	line-clamp: 1;
+}
+
+/* ─── Ensure our app resets WP defaults ─────────────────────────────────── */
+#securewp-sentinel-app * {
+	box-sizing: border-box;
+}
+
+#securewp-sentinel-app a {
+	text-decoration: none;
+	color: inherit;
+}
+
+#securewp-sentinel-app button {
+	cursor: pointer;
+	border: none;
+	background: transparent;
+	color: inherit;
+	font: inherit;
+}
+
+#securewp-sentinel-app input {
+	color: inherit;
+	font: inherit;
+}
+
+/* ─── Form field dark-theme overrides (defeats WP admin white bg) ────────── */
+#securewp-sentinel-app select,
+#securewp-sentinel-app input[type="date"],
+#securewp-sentinel-app input[type="text"],
+#securewp-sentinel-app input[type="email"],
+#securewp-sentinel-app input[type="number"],
+#securewp-sentinel-app input[type="search"],
+#securewp-sentinel-app input[type="password"] {
+	background-color: #2d3449 !important;
+	color: #dae2fd !important;
+	border: 1px solid rgba(69, 70, 77, 0.2) !important;
+	box-shadow: none !important;
+	outline: none;
+	width: 100%;
+	box-sizing: border-box;
+	margin: 0;
+}
+
+#securewp-sentinel-app select option {
+	background-color: #131b2e;
+	color: #dae2fd;
+}
+
+#securewp-sentinel-app input[type="date"]::-webkit-calendar-picker-indicator {
+	filter: invert(1) opacity(0.35);
+	cursor: pointer;
+}
+
+/* ─── Placeholder Visibility ─────────────────────────────────────────────── */
+#securewp-sentinel-app ::placeholder {
+	color: rgba(218, 226, 253, 0.45) !important;
+	opacity: 1 !important;
+}
+
+#securewp-sentinel-app :-ms-input-placeholder { color: rgba(218, 226, 253, 0.45) !important; }
+#securewp-sentinel-app ::-ms-input-placeholder { color: rgba(218, 226, 253, 0.45) !important; }
+
+/* ─── Checkout Specific Overrides ────────────────────────────────────────── */
+#securewp-sentinel-app .swp-checkout-input {
+	background-color: transparent !important;
+	border: none !important;
+}
+
+#securewp-sentinel-app .swp-checkout-input:focus {
+	background-color: transparent !important;
+	box-shadow: none !important;
+}

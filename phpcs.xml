@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<ruleset name="SecureWP Sentinel Ruleset">
+	<description>PHPCS ruleset for SecureWP Sentinel.</description>
+
+	<!-- Pass some flags to PHPCS:
+		 p flag: Show progress of the run.
+		 s flag: Show sniff codes in all reports.
+		 v flag: Print verbosely.
+	-->
+	<arg value="psv"/>
+
+	<!-- Check up to 8 files concurrently. -->
+	<arg name="parallel" value="8"/>
+
+	<!-- Only check PHP files. -->
+	<arg name="extensions" value="php"/>
+
+	<!-- Exclude the vendor directories and tests. -->
+	<exclude-pattern>*/vendor/*</exclude-pattern>
+	<exclude-pattern>*/node_modules/*</exclude-pattern>
+	<exclude-pattern>*/tests/*</exclude-pattern>
+	
+	<!-- Check all files in this directory and the directories below it. -->
+	<file>.</file>
+
+	<!-- Include the WordPress-Extra standard. -->
+	<rule ref="WordPress-Extra">
+		<!-- We allow short ternary -->
+		<exclude name="Universal.Operators.DisallowShortTernary.Found"/>
+	</rule>
+
+	<!-- Let's also check that everything is properly documented. -->
+	<rule ref="WordPress-Docs"/>
+
+	<!-- Check for cross-version support for PHP 7.4 and higher. -->
+	<config name="testVersion" value="7.4-"/>
+
+	<!-- Add in some extra text domain rules. -->
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array" value="securewp-sentinel"/>
+		</properties>
+	</rule>
+</ruleset>

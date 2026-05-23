@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<phpunit
+	bootstrap="tests/phpunit/bootstrap.php"
+	backupGlobals="false"
+	colors="true"
+	convertErrorsToExceptions="true"
+	convertNoticesToExceptions="true"
+	convertWarningsToExceptions="true"
+>
+	<testsuites>
+		<testsuite name="SecureWP Sentinel Test Suite">
+			<directory suffix=".php">tests/phpunit</directory>
+			<exclude>tests/phpunit/bootstrap.php</exclude>
+		</testsuite>
+	</testsuites>
+	<php>
+		<env name="WP_TESTS_DIR" value="/tmp/wordpress-tests-lib"/>
+	</php>
+</phpunit>

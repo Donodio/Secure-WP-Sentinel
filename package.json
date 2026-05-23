@@ -1,0 +1,17 @@
+{
+  "name": "securewp-sentinel",
+  "version": "1.0.0",
+  "description": "SecureWP Sentinel - Security scanner and vulnerability monitor",
+  "private": true,
+  "author": "SecureWP",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "vitest": "^1.0.0",
+    "jsdom": "^23.0.0",
+    "@testing-library/dom": "^9.0.0"
+  }
+}
